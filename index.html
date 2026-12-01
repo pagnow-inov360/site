@@ -76,7 +76,7 @@ h2{font-size:clamp(32px,4.4vw,54px)}
 /* abertura */
 .abre{padding:64px 0 0}
 .abre .wrap{display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:end}
-.abre h1{font-size:clamp(42px,6vw,76px);margin:18px 0 24px}
+.abre h1{font-size:clamp(36px,4.4vw,60px);margin:18px 0 24px;max-width:16ch}
 .abre .acoes{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 40px}
 .fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-bottom:64px}
 .fatos div{padding:16px 28px 0 0}
@@ -431,6 +431,26 @@ footer .logo .nome{font-size:21px}
 .abre .tablet.fone img{aspect-ratio:720/1600;border-radius:36px}
 .abre .tablet.fone::after{left:11px;right:11px}
 @media(max-width:980px){.abre .disp{margin-top:8px}.abre .disp:has(.fone){justify-self:center;width:300px}}
+
+/* só no PagNow */
+.exc{background:var(--k);color:#fff;position:relative;overflow:hidden}
+.exc::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--kline) 1px,transparent 1px),linear-gradient(90deg,var(--kline) 1px,transparent 1px);background-size:48px 48px;opacity:.35;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.exc .wrap{position:relative}
+.exc .cab .mono{color:var(--y)}
+.exc h2{color:#fff}
+.exc .lede{color:var(--kt)}
+.excs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--kline);border:1px solid var(--kline);border-radius:18px;overflow:hidden}
+.excs li{background:var(--k2);padding:28px 24px 26px;display:flex;flex-direction:column;gap:10px;transition:background .2s}
+.excs li:hover{background:#171a22}
+.excs .ico{width:44px;height:44px;border-radius:12px;background:rgba(255,214,10,.1);color:var(--y);display:grid;place-items:center}
+.excs .ico svg{width:22px;height:22px}
+.excs .selo{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--y);margin-top:8px}
+.excs b{font:800 21px/1.18 var(--disp);letter-spacing:-.02em}
+.excs p{color:var(--kt);font-size:15px;line-height:1.55;flex:1}
+.excs .ganho{font:600 13px/1.3 var(--mono);color:#fff;border-top:1px solid var(--kline);padding-top:14px;margin-top:6px}
+.exc .cta{margin-top:40px}
+@media(max-width:1080px){.excs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.excs{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -438,7 +458,7 @@ footer .logo .nome{font-size:21px}
 <header class="topo">
   <div class="wrap">
     <a class="logo" href="#" aria-label="PagNow, início"><svg class="sim" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#FFD60A"/><g transform="translate(32 32) scale(.9) translate(-33.5 -35)" fill="none" stroke="#0b0b0b" stroke-linecap="round"><path d="M15 23v32" stroke-width="8"/><circle cx="25" cy="31" r="8.5" stroke-width="7.5"/><path d="M40.5 19.2a17 17 0 0 1 0 23.6" stroke-width="4.6"/><path d="M46.6 13.3a25.5 25.5 0 0 1 0 35.4" stroke-width="4.6"/></g></svg><span class="nome">Pag<b>Now</b></span></a>
-    <nav aria-label="Seções"><a href="#diferenciais">Diferenciais</a><a href="#compra">A compra</a><a href="#painel">Painel</a><a href="#seguranca">Segurança</a><a href="#modulos">Módulos</a><a href="#planos">Planos</a></nav>
+    <nav aria-label="Seções"><a href="#exclusivos">Só no PagNow</a><a href="#diferenciais">Diferenciais</a><a href="#compra">A compra</a><a href="#painel">Painel</a><a href="#seguranca">Segurança</a><a href="#modulos">Módulos</a><a href="#planos">Planos</a></nav>
     <a class="btn pri" href="#contato">Fale conosco</a>
   </div>
 </header>
@@ -448,9 +468,9 @@ footer .logo .nome{font-size:21px}
   <div class="wrap">
     <div>
       <p class="mono" style="color:var(--ink3)">Sistema de autoatendimento · mercadinhos autônomos</p>
-      <h1>O sistema que opera o seu mercadinho autônomo.</h1>
-      <p class="lede">Caixa no tablet, cartão e Pix Mercado Pago, nota fiscal automática e estoque por loja. Feito e usado dentro da rede Beep Smart Mercadinhos, no Ceará.</p>
-      <ul class="chips" aria-label="Diferenciais do sistema"><li><a href="#diferenciais">Câmera no caixa</a></li><li><a href="#diferenciais">Estoque pela nota</a></li><li><a href="#diferenciais">Comandos de voz</a></li><li><a href="#diferenciais">App do cliente</a></li><li><a href="#diferenciais">Abastecimento simples</a></li><li><a href="#diferenciais">Nota fiscal no automático</a></li><li><a href="#diferenciais">Espaço para publicidade</a></li></ul>
+      <h1>O melhor aplicativo de autoatendimento do Brasil, feito por quem vive essa rotina.</h1>
+      <p class="lede">Caixa no tablet que atende por voz, vende até sem internet, emite a nota sozinho e conversa com uma Inteligência que diz o que comprar e o que levar a cada loja. Criado e usado todos os dias nas lojas da rede Beep Smart Mercadinhos, no Ceará.</p>
+      <ul class="chips" aria-label="O que só o PagNow tem"><li><a href="#exclusivos">Vende sem internet</a></li><li><a href="#exclusivos">Pedido por voz</a></li><li><a href="#exclusivos">Inteligência do negócio</a></li><li><a href="#exclusivos">Conferência com vídeo</a></li><li><a href="#exclusivos">App do abastecedor</a></li><li><a href="#exclusivos">Tela verde e vermelha</a></li><li><a href="#exclusivos">Sua marca no sistema</a></li><li><a href="#exclusivos">Mídia no caixa</a></li></ul>
       <div class="acoes">
         <a class="btn pri" href="#contato">Quero na minha loja</a>
         <a class="btn sec" href="#compra">Ver uma compra completa</a>
@@ -479,16 +499,31 @@ footer .logo .nome{font-size:21px}
       <li><time>19:50</time><span class="t">NFC-e autorizada</span><span class="d">SEFAZ-CE · nº 1200</span><span class="ok">OK</span></li>
       <li><time>19:35</time><span class="t">Venda paga</span><span class="d">Loja Torre B · Pix</span><span class="v">R$ 29,74</span></li>
       <li><time>19:31</time><span class="t">Idade confirmada</span><span class="d">Loja Torre B · cerveja · imagem gravada</span><span class="ok">18+</span></li>
-      <li><time>19:12</time><span class="t">Abaixo do mínimo</span><span class="d">Loja Torre B · 8 produtos para repor</span><span class="at">Repor</span></li>
+      <li><time>19:12</time><span class="t">Inteligência</span><span class="d">Loja Torre B · 3 produtos para levar amanhã</span><span class="at">Repor</span></li>
+      <li><time>19:04</time><span class="t">Internet caiu</span><span class="d">Loja Aldeota · clientes comprando pelo celular com Pix</span><span class="ok">Vendendo</span></li>
       <li><time>18:40</time><span class="t">NF-e de compra</span><span class="d">Distribuidora · chegou pela SEFAZ</span><span class="at">Conferir</span></li>
     </ol>
+  </div>
+</section>
+
+<section class="exc" id="exclusivos">
+  <div class="wrap">
+    <div class="cab">
+      <p class="mono">01 · Só no PagNow</p>
+      <div>
+        <h2>Oito coisas que você não encontra em outro sistema de autoatendimento.</h2>
+        <p class="lede">Cada uma nasceu de um problema real das nossas lojas e hoje roda todos os dias na rede Beep Smart Mercadinhos.</p>
+      </div>
+    </div>
+    <ol class="excs"><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><path d="M12 20h.01"/></svg></span><span class="selo mono">Só no PagNow</span><b>Vende até sem internet</b><p>A internet da loja caiu? O caixa mostra um QR e o cliente compra pelo celular, com Pix. Quando a conexão volta, tudo se acerta sozinho.</p><span class="ganho">Contingência automática</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></span><span class="selo mono">Só no PagNow</span><b>Pedido por voz</b><p>O cliente fala “duas Cocas e um absorvente” e o caixa monta o carrinho. Entende nomes, quantidades e abreviações do dia a dia.</p><span class="ganho">Atende quem não quer procurar</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg></span><span class="selo mono">Só no PagNow</span><b>Inteligência do negócio</b><p>Cruza vendas, estoque e notas de compra. Diz o que comprar, o que levar a cada loja, o que está parado e onde a margem caiu. E responde perguntas em português.</p><span class="ganho">Decisão pronta todo dia</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><span class="selo mono">Só no PagNow</span><b>Conferência com vídeo</b><p>Todas as tentativas de compra, inclusive as que não terminaram, por caixa e por horário, prontas para comparar com as câmeras da loja.</p><span class="ganho">Furto vira prova</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg></span><span class="selo mono">Só no PagNow</span><b>Logística e app do abastecedor</b><p>Agenda de cada fornecedor, compra até a próxima entrega e lista do abastecedor no celular, na ordem da rota. Bipou, saiu da lista.</p><span class="ganho">Reposição sem papel</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="18" rx="2"/><rect x="13" y="3" width="8" height="18" rx="2"/></svg></span><span class="selo mono">Só no PagNow</span><b>Tela verde, tela vermelha</b><p>A câmera da loja vê como cada compra terminou. Verde só depois que o Mercado Pago confirma. Bebida alcoólica pede 18+ com imagem gravada.</p><span class="ganho">Controle visual na hora</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><path d="M7.5 7.5h.01"/></svg></span><span class="selo mono">Só no PagNow</span><b>Sua marca no sistema</b><p>Caixa, app do cliente e painel com o logo e as cores da sua rede. O seu cliente vê a sua loja, não um fornecedor.</p><span class="ganho">Para redes e franquias</span></li><li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M10 8.5v5l4-2.5z"/></svg></span><span class="selo mono">Só no PagNow</span><b>Mídia no caixa</b><p>Enquanto espera o próximo cliente, a tela vira vitrine de anúncios por horário, com relatório para quem anunciou.</p><span class="ganho">Uma renda a mais por loja</span></li></ol>
+    <div class="cta"><div><b>Veja os oito funcionando numa loja de verdade.</b><span class="t">Mostramos pelo WhatsApp, com vídeo do caixa e do painel.</span></div><div class="bts"><a class="btn pri" href="#contato">Quero ver funcionando</a><a class="btn sec" href="https://wa.me/5585999017203" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div>
   </div>
 </section>
 
 <section class="dif" id="diferenciais">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">01 · Diferenciais</p>
+      <p class="mono">02 · Diferenciais</p>
       <div>
         <h2>O que a loja deixa de fazer na mão, e o que passa a ganhar.</h2>
         <p class="lede">Cada item abaixo funciona dentro do mesmo sistema, sem planilha e sem programa à parte.</p>
@@ -510,7 +545,7 @@ footer .logo .nome{font-size:21px}
         <p>O cliente instala pelo QR da loja e vê produtos, preços, estoque e ofertas. Você decide, por loja e por cliente, como ele compra:</p>
         <ul>
           <li><strong>Só consulta.</strong> Vê o que tem e quanto custa.</li>
-          <li><strong>Compra no celular.</strong> Paga com Pix ou cartão no app, sem passar no caixa.</li>
+          <li><strong>Compra no celular.</strong> Paga com Pix no app, sem passar no caixa.</li>
           <li><strong>A pagar.</strong> Paga só as compras que a loja registrar para ele.</li>
         </ul>
       </div>
@@ -526,7 +561,7 @@ footer .logo .nome{font-size:21px}
 <section id="compra">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">02 · A compra</p>
+      <p class="mono">03 · A compra</p>
       <div>
         <h2>Do beep à nota fiscal em menos de um minuto.</h2>
         <p class="lede">O cliente faz tudo sozinho, guiado pela tela e por voz. Estas são as telas do caixa, como aparecem na loja.</p>
@@ -556,7 +591,7 @@ footer .logo .nome{font-size:21px}
 <section class="painel" id="painel">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">03 · O painel</p>
+      <p class="mono">04 · O painel</p>
       <div>
         <h2>Cada venda aparece no painel na mesma hora.</h2>
         <p class="lede">Vendas por loja, notas de compra, produtos e aparelhos em um só lugar. Funciona no computador e no celular.</p>
@@ -584,7 +619,7 @@ footer .logo .nome{font-size:21px}
 <section class="seg" id="seguranca">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">04 · Segurança</p>
+      <p class="mono">05 · Segurança</p>
       <div>
         <h2>Verde é pago. Vermelho, não.</h2>
         <p class="lede">A cor da tela diz para a câmera da loja como a compra terminou. Bebida alcoólica só entra no carrinho depois que o cliente confirma a idade.</p>
@@ -605,7 +640,7 @@ footer .logo .nome{font-size:21px}
 <section class="painel" id="modulos">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">05 · Módulos</p>
+      <p class="mono">06 · Módulos</p>
       <div><h2>Tudo o que a loja precisa, num sistema só.</h2></div>
     </div>
     <table class="ficha">
@@ -619,6 +654,13 @@ footer .logo .nome{font-size:21px}
         <tr><td>App do cliente e anúncios</td><td>App instalado pelo QR da loja, ofertas e anúncios na tela do caixa com relatório para o anunciante.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Abastecimento</td><td>Mínimo e máximo por produto em cada loja, lista do que levar e perdas apontadas na reposição.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Kit Pronto</td><td>Tablet de fábrica que se liga à sua loja por QR code, com assistente que monta o cadastro.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>Inteligência</td><td>Compras, abastecimento, mínimo e máximo, produtos parados e margem por loja, com perguntas respondidas em português.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>Venda sem internet</td><td>Se o caixa perde a conexão, o cliente compra pelo celular com Pix. Tudo volta ao normal sozinho.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>Pedido por voz</td><td>O cliente diz o que quer e o caixa monta o carrinho, entendendo abreviações e quantidades.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>Conferência com vídeo</td><td>Todas as tentativas de compra por caixa, horário e pagamento, inclusive as não finalizadas.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>Logística</td><td>Agenda de fornecedores, compra por agenda em embalagens, lista por fornecedor e app do abastecedor na ordem da rota.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>PDV com vendedor</td><td>Mesmo sistema operado por um atendente, para hotel, pousada ou loja com balcão.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>Sua marca</td><td>Caixa, app e painel com o logo e as cores do cliente.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Financeiro</td><td>Visão financeira completa por loja: vendas, custos, formas de pagamento e estornos num lugar só.</td><td><span class="st">Em uso</span></td></tr>
       </tbody>
     </table>
@@ -628,7 +670,7 @@ footer .logo .nome{font-size:21px}
 <section class="kit" id="kit">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">06 · Implantação</p>
+      <p class="mono">07 · Implantação</p>
       <div>
         <h2>Da assinatura à primeira venda em até 7 dias.</h2>
         <p class="lede">Você não precisa de técnico. A meta vale com os produtos e o certificado digital em mãos.</p>
@@ -647,7 +689,7 @@ footer .logo .nome{font-size:21px}
 <section id="planos">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">07 · Planos</p>
+      <p class="mono">08 · Planos</p>
       <div>
         <h2>A partir de R$ 149 por loja.</h2>
         <p class="lede">Mensalidade fixa, sem parte do faturamento. Contrato de 12 meses. Servidor, atualizações da SEFAZ e suporte incluídos.</p>
@@ -690,7 +732,7 @@ footer .logo .nome{font-size:21px}
 
 <section class="painel" id="duvidas">
   <div class="wrap">
-    <div class="cab"><p class="mono">08 · Dúvidas</p><div><h2>Perguntas de dono de loja.</h2></div></div>
+    <div class="cab"><p class="mono">09 · Dúvidas</p><div><h2>Perguntas de dono de loja.</h2></div></div>
     <dl class="duv">
       <div><dt>Preciso de funcionário na loja?</dt><dd>Para vender, não. Você precisa de alguém para repor as prateleiras, e o sistema diz o que levar.</dd></div>
       <div><dt>Quais equipamentos eu preciso?</dt><dd>Um tablet de 10 polegadas fixo, um leitor de código de barras e uma maquininha Mercado Pago Point.</dd></div>
@@ -705,7 +747,7 @@ footer .logo .nome{font-size:21px}
 <section class="contato" id="contato">
   <div class="wrap">
     <div>
-      <p class="mono">09 · Contato</p>
+      <p class="mono">10 · Contato</p>
       <h2>Vamos colocar sua loja para vender sozinha.</h2>
       <p class="lede">Conte como é a sua operação. A resposta vem pelo WhatsApp, com uma proposta para o seu caso.</p>
       <a class="whats" href="https://wa.me/5585999017203" target="_blank" rel="noopener">WhatsApp (85) 99901-7203</a>
