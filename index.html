@@ -547,18 +547,7 @@ footer .logo .nome{font-size:21px}
 .d-b.w{background:rgba(255,255,255,.18)!important;border-color:transparent!important;align-self:center;padding:3cqw 7cqw;margin-top:4cqw}
 .d-b[disabled]{opacity:.4;cursor:default}
 .d-f{margin:0;text-align:center;font-size:2.8cqw;color:#666}
-.d-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6cqw;overflow:auto;flex:1;align-content:start}
-.d-p{position:relative;background:#171717!important;border:1.5px solid #262626!important;border-radius:3cqw;overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:0 0 2.6cqw!important;transition:border-color .15s}
-.d-p img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;display:block}
-.d-p span{font-size:3.3cqw;font-weight:700;padding:2cqw 2.6cqw 1cqw;line-height:1.2;min-height:9cqw}
-.d-p b{font-size:4cqw;color:var(--y);padding:0 2.6cqw}
-.d-p i{position:absolute;right:2.4cqw;bottom:2.4cqw;width:8cqw;height:8cqw;border-radius:2cqw;background:var(--y);color:#111;font:800 5cqw/8cqw Inter,sans-serif;text-align:center;font-style:normal}
-.d-p em{position:absolute;right:2.4cqw;top:2.4cqw;min-width:6.5cqw;height:6.5cqw;border-radius:99px;background:var(--y);color:#111;font:800 3.6cqw/6.5cqw Inter,sans-serif;text-align:center;font-style:normal;display:none}
-.d-p.tem{border-color:var(--y)!important}.d-p.tem em{display:block}
-.d-p.pop{animation:pop .3s}
 @keyframes pop{40%{transform:scale(.96)}}
-.d-barra{display:flex!important;align-items:center;justify-content:space-between;background:var(--y)!important;color:#111!important;border-radius:3cqw;padding:3.4cqw 4cqw;font-weight:800!important;font-size:3.8cqw!important}
-.d-barra .n{background:rgba(0,0,0,.12);border-radius:2cqw;padding:1cqw 2.2cqw;font-size:3.2cqw}
 .d-lista{flex:1;overflow:auto;display:flex;flex-direction:column;gap:2cqw}
 .d-lista.mini{flex:0 1 auto;max-height:42cqw}
 .d-it{display:flex;align-items:center;gap:3cqw;background:#161616;border-radius:3cqw;padding:2.4cqw}
@@ -598,7 +587,7 @@ footer .logo .nome{font-size:21px}
 .teste-passos li::before{content:counter(p);grid-row:span 2;width:36px;height:36px;border-radius:10px;background:var(--y);color:#111;font:800 16px/36px var(--disp);text-align:center}
 .teste-passos b{font:800 19px var(--disp)}.teste-passos span{color:var(--kt);font-size:15px}
 .btn.claro{border-color:#fff;color:#fff}.btn.claro:hover{background:#fff;color:#111}
-@media(max-width:900px){.teste-g{grid-template-columns:1fr;gap:40px}.dmt{max-width:420px;width:100%;margin:0 auto}}
+@media(max-width:900px){.teste-g{grid-template-columns:1fr;gap:40px}.dmt{width:100%}}
 @media(prefers-reduced-motion:reduce){.d-toque,.d-mic span,.d-card,.d-spin,.nuc-tick .mono i{animation:none}}
 .topo nav a{white-space:nowrap}
 .ia-breve .st::before{content:none}.ia-breve .st{background:#fff6cc;border-color:#e8d27a;color:#7a5d00}
@@ -606,14 +595,44 @@ footer .logo .nome{font-size:21px}
 .car{position:relative;aspect-ratio:800/1280;border-radius:22px;overflow:hidden;background:#0b0b0b}
 .abre .tablet.tab .car .sl{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .55s ease}
 .abre .tablet.tab .car .sl.on{opacity:1}
-.car .rosto{position:absolute;top:1.6%;right:2.4%;width:19%;aspect-ratio:153/205;border:2px solid var(--y);border-radius:9%/7%;overflow:hidden;background:#000;opacity:0;transform:scale(.92);transition:opacity .4s,transform .4s;z-index:2}
+.car .rosto{position:absolute;top:1.6%;right:2.4%;width:25%;display:flex;flex-direction:column;border:2px solid var(--y);border-radius:2.2cqw;overflow:hidden;background:#000;opacity:0;transform:scale(.92);transition:opacity .4s,transform .4s;z-index:2}
 .car .rosto.on{opacity:1;transform:none}
-.abre .tablet.tab .car .rosto img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0}
-.car .rosto span{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.62);color:#fff;font:700 1.55cqw/1.2 Inter,sans-serif;text-align:center;padding:1cqw .6cqw;letter-spacing:.02em}
+.abre .tablet.tab .car .rosto img{width:100%;height:auto;aspect-ratio:153/205;object-fit:cover;border-radius:0;display:block}
+.car .rosto span{display:block;background:#000;color:#fff;font:700 1.75cqw/1.2 Inter,sans-serif;text-align:center;padding:1cqw .6cqw;letter-spacing:.02em}
 .car-leg{align-items:center}
 .car-leg .pts{display:flex;gap:6px}
 .car-leg .pts button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#3a3d46;cursor:pointer;transition:width .3s,background .3s}
 .car-leg .pts button[aria-current]{width:22px;background:var(--y)}
+
+.teste-esq{display:flex;flex-direction:column;gap:22px}
+.d-logo.sm{font-size:5cqw}
+.d-pill.y{background:var(--y);color:#111}
+.d-leitor{position:relative;align-self:center;margin-top:20cqw;width:46cqw;color:#fff;opacity:.92}
+.d-leitor svg{width:100%;display:block}
+.d-leitor i{position:absolute;left:-6%;right:-6%;top:50%;height:2px;background:#ff3b3b;box-shadow:0 0 12px 3px rgba(255,59,59,.7);animation:laser 1.8s ease-in-out infinite}
+@keyframes laser{0%,100%{top:8%}50%{top:92%}}
+.d-vit{position:relative;background:#fff;border-radius:3.4cqw;overflow:hidden;display:flex;flex-direction:column;flex:none}
+.d-vit img{width:100%;height:46cqw;object-fit:contain;background:#fff}
+.d-vit div{display:flex;justify-content:space-between;align-items:center;gap:2cqw;background:#181818;padding:2.6cqw 3.4cqw}
+.d-vit span{font-size:3.6cqw;font-weight:700}.d-vit b{color:var(--y);font:800 4.6cqw var(--disp)}
+.d-laser{position:absolute;left:0;right:0;top:0;height:2px;background:#ff3b3b;box-shadow:0 0 14px 4px rgba(255,59,59,.65);opacity:0}
+.d-vit.bip .d-laser{animation:varre .45s ease-out}
+.d-vit.bip img{animation:surge .35s ease-out}
+@keyframes varre{0%{top:0;opacity:1}100%{top:46cqw;opacity:0}}
+@keyframes surge{from{transform:scale(.92);opacity:.4}}
+.prat .mono{margin:0 0 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--kt)}
+.prat-g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.pt{position:relative;background:#fff;border:0;border-radius:12px;padding:6px 6px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;transition:transform .15s,box-shadow .15s}
+.pt:hover{transform:translateY(-3px);box-shadow:0 10px 20px -10px rgba(255,214,10,.6)}
+.pt img{width:100%;aspect-ratio:1;object-fit:contain}
+.pt span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pt .cb{width:70%;color:#111}
+.pt.ok{animation:ptok .5s}
+.pt.nao{animation:ptnao .35s}
+@keyframes ptok{30%{transform:translateY(-8px);box-shadow:0 0 0 3px var(--y)}}
+@keyframes ptnao{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:900px){.teste-esq{max-width:420px;width:100%;margin:0 auto}.prat-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.d-leitor i,.d-vit.bip .d-laser{animation:none}}
 </style>
 </head>
 <body>
@@ -645,8 +664,8 @@ footer .logo .nome{font-size:21px}
       </div>
     </div>
     <figure class="disp">
-      <div class="tablet tab"><div class="scr car" id="carro" aria-roledescription="carrossel" aria-label="Fluxo de compra no caixa"><img class="sl on" src="telas/caixa-inicio.webp" alt="Tela inicial do caixa: toque para começar ou passe o código de barras" width="800" height="1280" fetchpriority="high" data-l="Início"><img class="sl" src="telas/caixa-hero.webp" alt="Categorias de produtos com fotos" width="800" height="1280" loading="lazy" data-l="Categorias" data-r aria-hidden="true"><img class="sl" src="telas/caixa-produtos.webp" alt="Busca de produtos com foto e preço" width="800" height="1280" loading="lazy" data-l="Produtos" data-r aria-hidden="true"><img class="sl" src="telas/caixa-carrinho.webp" alt="Carrinho com foto, preço de cada item e total" width="800" height="1280" loading="lazy" data-l="Carrinho" data-r aria-hidden="true"><img class="sl" src="telas/caixa-pagamento.webp" alt="Escolha da forma de pagamento: Pix, débito, crédito ou aproximação" width="800" height="1280" loading="lazy" data-l="Pagamento" data-r aria-hidden="true"><img class="sl" src="telas/caixa-finalizada.webp" alt="Tela verde de compra finalizada" width="800" height="1280" loading="lazy" data-l="Finalizada" data-r aria-hidden="true"><div class="rosto" aria-hidden="true"><img src="telas/rosto-demo.webp" alt="" width="216" height="252"><span>VOCÊ ESTÁ SENDO FILMADO</span></div></div></div>
-      <figcaption class="leg mono car-leg"><span id="carL">1/6 · Início</span><span class="pts" id="carP"><button type="button" aria-label="Tela 1: Início" aria-current="true"></button><button type="button" aria-label="Tela 2: Categorias"></button><button type="button" aria-label="Tela 3: Produtos"></button><button type="button" aria-label="Tela 4: Carrinho"></button><button type="button" aria-label="Tela 5: Pagamento"></button><button type="button" aria-label="Tela 6: Finalizada"></button></span></figcaption>
+      <div class="tablet tab"><div class="scr car" id="carro" aria-roledescription="carrossel" aria-label="Fluxo de compra no caixa"><img class="sl on" src="telas/caixa-inicio.webp" alt="Tela inicial do caixa: passe o código de barras no leitor para começar" width="800" height="1280" fetchpriority="high" data-l="Início"><img class="sl" src="telas/caixa-bip-1.webp" alt="O produto bipado aparece grande, com foto, nome e preço, e entra no carrinho" width="800" height="1280" loading="lazy" data-l="Bipou o primeiro produto" data-r aria-hidden="true"><img class="sl" src="telas/caixa-carrinho.webp" alt="Carrinho com os produtos bipados, quantidade de cada um e total" width="800" height="1280" loading="lazy" data-l="Bipou mais produtos" data-r aria-hidden="true"><img class="sl" src="telas/caixa-pagamento.webp" alt="Escolha da forma de pagamento: Pix, débito, crédito ou aproximação" width="800" height="1280" loading="lazy" data-l="Pagamento" data-r aria-hidden="true"><img class="sl" src="telas/caixa-finalizada.webp" alt="Tela verde de compra finalizada" width="800" height="1280" loading="lazy" data-l="Compra finalizada" data-r aria-hidden="true"><div class="rosto" aria-hidden="true"><img src="telas/rosto-demo.webp" alt="" width="216" height="252"><span>VOCÊ ESTÁ SENDO FILMADO</span></div></div></div>
+      <figcaption class="leg mono car-leg"><span id="carL">1/5 · Início</span><span class="pts" id="carP"><button type="button" aria-label="Tela 1: Início" aria-current="true"></button><button type="button" aria-label="Tela 2: Bipou o primeiro produto"></button><button type="button" aria-label="Tela 3: Bipou mais produtos"></button><button type="button" aria-label="Tela 4: Pagamento"></button><button type="button" aria-label="Tela 5: Compra finalizada"></button></span></figcaption>
     </figure>
   </div>
 </section>
@@ -725,15 +744,14 @@ footer .logo .nome{font-size:21px}
     <div class="cab">
       <p class="mono">03 · Teste agora</p>
       <div>
-        <h2>Faça uma compra no caixa do PagNow, aqui mesmo.</h2>
-        <p class="lede">Toque nos produtos, peça por voz e pague. É uma demonstração: nada é cobrado e nada é gravado.</p>
+        <h2>Passe os produtos no leitor e faça uma compra, aqui mesmo.</h2>
+        <p class="lede">Bipe os produtos, peça por voz e pague. É uma demonstração: nada é cobrado e nada é gravado.</p>
       </div>
     </div>
     <div class="teste-g">
-      <div class="tablet dmt"><div class="dm" id="dm" aria-live="polite">
-        <div class="dt on" data-t="ini"><div class="d-top"><span class="d-logo">Sua loja</span><span class="d-pill">Demonstração</span></div><button type="button" class="d-toque" data-go="prod" aria-label="Toque para começar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M8 8v8M12 8v8M16 8v8"/></svg></button><p class="d-h">Toque para começar</p><p class="d-s">ou passe o código de barras no leitor</p><div class="d-bts"><button type="button" class="d-b" data-go="prod">Escolher produtos na tela</button><button type="button" class="d-b" data-go="voz">Pedir por voz</button></div><p class="d-f">Ambiente monitorado por câmeras</p></div>
-        <div class="dt" data-t="prod"><div class="d-top"><button type="button" class="d-volta" data-go="ini">‹ Início</button><b>Escolha o produto</b></div><div class="d-grid"><button type="button" class="d-p" data-id="coca-lata"><img src="demo/coca-lata.webp" alt="" width="240" height="240"><span>Coca-Cola Lata 350 ml</span><b>R$ 6,90</b><i aria-hidden="true">+</i><em></em></button><button type="button" class="d-p" data-id="coca-zero-lata"><img src="demo/coca-zero-lata.webp" alt="" width="240" height="240"><span>Coca-Cola Zero Lata 350 ml</span><b>R$ 6,90</b><i aria-hidden="true">+</i><em></em></button><button type="button" class="d-p" data-id="coca-2l"><img src="demo/coca-2l.webp" alt="" width="240" height="240"><span>Coca-Cola 2 L</span><b>R$ 16,90</b><i aria-hidden="true">+</i><em></em></button><button type="button" class="d-p" data-id="coca-zero-15l"><img src="demo/coca-zero-15l.webp" alt="" width="240" height="240"><span>Coca-Cola Zero 1,5 L</span><b>R$ 12,90</b><i aria-hidden="true">+</i><em></em></button><button type="button" class="d-p" data-id="coca-1l"><img src="demo/coca-1l.webp" alt="" width="240" height="240"><span>Coca-Cola 1 L</span><b>R$ 12,90</b><i aria-hidden="true">+</i><em></em></button><button type="button" class="d-p" data-id="coca-sleek"><img src="demo/coca-sleek.webp" alt="" width="240" height="240"><span>Coca-Cola sem açúcar 220 ml</span><b>R$ 5,50</b><i aria-hidden="true">+</i><em></em></button></div><button type="button" class="d-barra" data-go="car"><span class="n" id="dQtd">0 itens</span><span>Ver carrinho</span><span id="dTot1">R$ 0,00</span></button></div>
-        <div class="dt" data-t="car"><div class="d-top"><button type="button" class="d-volta" data-go="prod">‹ Produtos</button><b>Seu carrinho</b></div><div class="d-lista" id="dLista"></div><div class="d-tot"><span>Total</span><b id="dTot2">R$ 0,00</b></div><div class="d-acoes"><button type="button" class="d-b" data-go="prod">Produtos</button><button type="button" class="d-b y" data-go="pag" id="dPagar">Pagar</button></div><button type="button" class="d-cancel" data-act="cancelar">Cancelar compra</button></div>
+      <div class="teste-esq"><div class="tablet dmt"><div class="dm" id="dm" aria-live="polite">
+        <div class="dt on" data-t="ini"><div class="d-top"><span class="d-logo">Sua loja</span><span class="d-pill">Demonstração</span></div><div class="d-leitor" aria-hidden="true"><svg viewBox="0 0 64 40"><g fill="currentColor"><rect x="2" y="2" width="3" height="36"/><rect x="8" y="2" width="1.5" height="36"/><rect x="12" y="2" width="4" height="36"/><rect x="19" y="2" width="2" height="36"/><rect x="24" y="2" width="1.5" height="36"/><rect x="28" y="2" width="5" height="36"/><rect x="36" y="2" width="1.5" height="36"/><rect x="40" y="2" width="3" height="36"/><rect x="46" y="2" width="1.5" height="36"/><rect x="50" y="2" width="4" height="36"/><rect x="57" y="2" width="2" height="36"/><rect x="61" y="2" width="1.5" height="36"/></g></svg><i></i></div><p class="d-h">Passe o código de barras no leitor</p><p class="d-s">Toque num produto embaixo do tablet: é como passar no leitor</p><div class="d-bts"><button type="button" class="d-b" data-go="voz">Pedir por voz</button></div><p class="d-f">Ambiente monitorado por câmeras</p></div>
+        <div class="dt" data-t="car"><div class="d-top"><span class="d-logo sm">Sua loja</span><span class="d-pill y" id="dQtd">0 itens</span></div><div class="d-vit" id="dVit"><img id="dVitImg" src="demo/coca-zero-lata.webp" alt=""><div><span id="dVitNome"></span><b id="dVitPreco"></b></div><i class="d-laser" aria-hidden="true"></i></div><div class="d-lista" id="dLista"></div><div class="d-tot"><span>Total</span><b id="dTot2">R$ 0,00</b></div><div class="d-acoes"><button type="button" class="d-b" data-go="voz">Pedir por voz</button><button type="button" class="d-b y" data-go="pag" id="dPagar">Pagar</button></div><button type="button" class="d-cancel" data-act="cancelar">Cancelar compra</button></div>
         <div class="dt" data-t="pag"><div class="d-top"><button type="button" class="d-volta" data-go="car">‹ Carrinho</button><b>Como quer pagar?</b></div><div class="d-tot big"><span>Total</span><b id="dTot3">R$ 0,00</b></div><div class="d-formas"><button type="button" data-pay="pix"><b>Pix</b><span>QR na tela</span></button><button type="button" data-pay="cartao"><b>Débito</b><span>Na maquininha</span></button><button type="button" data-pay="cartao"><b>Crédito</b><span>Na maquininha</span></button><button type="button" data-pay="cartao"><b>Aproximação</b><span>Encoste o cartão</span></button></div></div>
         <div class="dt" data-t="pix"><div class="d-top"><button type="button" class="d-volta" data-go="pag">‹ Voltar</button><b>Pague com Pix</b></div><div class="d-qr" id="dQr" aria-hidden="true"></div><p class="d-h sm">Aponte a câmera do app do banco</p><p class="d-s"><span class="d-spin"></span>Aguardando o pagamento… (demonstração)</p></div>
         <div class="dt" data-t="cartao"><div class="d-top"><b>Na maquininha</b></div><div class="d-card" aria-hidden="true"><span></span></div><p class="d-h sm">Insira ou aproxime o cartão na maquininha</p><p class="d-s"><span class="d-spin"></span>Esperando a maquininha… (demonstração)</p></div>
@@ -741,9 +759,10 @@ footer .logo .nome{font-size:21px}
         <div class="dt ok" data-t="ok"><div class="d-marca"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><p class="d-h big">Compra finalizada</p><p class="d-s" id="dOkTxt">Obrigado!</p><button type="button" class="d-b w" data-act="nova">Nova compra</button></div>
         <div class="dt ruim" data-t="ruim"><div class="d-marca"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6"><path d="M6 6l12 12M18 6L6 18"/></svg></div><p class="d-h big">Compra não finalizada</p><p class="d-s">Os produtos devem voltar à prateleira</p><button type="button" class="d-b w" data-act="nova">Nova compra</button></div>
       </div></div>
+      <div class="prat"><p class="mono">Prateleira · toque para passar no leitor</p><div class="prat-g" id="prat"><button type="button" class="pt" data-bip="coca-zero-lata" data-nome="Coca-Cola Zero Lata 350 ml" data-preco="R$ 6,90"><img src="demo/coca-zero-lata.webp" alt="" width="240" height="240"><span>Coca-Cola Zero Lata 350 ml</span><svg class="cb" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 0v12M4 0v12M6 0v12M10 0v12M13 0v12M17 0v12M19 0v12M23 0v12M27 0v12M29 0v12M33 0v12M36 0v12M39 0v12" stroke="currentColor" stroke-width="1.4"/></svg></button><button type="button" class="pt" data-bip="coca-lata" data-nome="Coca-Cola Lata 350 ml" data-preco="R$ 6,90"><img src="demo/coca-lata.webp" alt="" width="240" height="240"><span>Coca-Cola Lata 350 ml</span><svg class="cb" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 0v12M4 0v12M6 0v12M10 0v12M13 0v12M17 0v12M19 0v12M23 0v12M27 0v12M29 0v12M33 0v12M36 0v12M39 0v12" stroke="currentColor" stroke-width="1.4"/></svg></button><button type="button" class="pt" data-bip="coca-2l" data-nome="Coca-Cola 2 L" data-preco="R$ 16,90"><img src="demo/coca-2l.webp" alt="" width="240" height="240"><span>Coca-Cola 2 L</span><svg class="cb" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 0v12M4 0v12M6 0v12M10 0v12M13 0v12M17 0v12M19 0v12M23 0v12M27 0v12M29 0v12M33 0v12M36 0v12M39 0v12" stroke="currentColor" stroke-width="1.4"/></svg></button><button type="button" class="pt" data-bip="coca-zero-15l" data-nome="Coca-Cola Zero 1,5 L" data-preco="R$ 12,90"><img src="demo/coca-zero-15l.webp" alt="" width="240" height="240"><span>Coca-Cola Zero 1,5 L</span><svg class="cb" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 0v12M4 0v12M6 0v12M10 0v12M13 0v12M17 0v12M19 0v12M23 0v12M27 0v12M29 0v12M33 0v12M36 0v12M39 0v12" stroke="currentColor" stroke-width="1.4"/></svg></button><button type="button" class="pt" data-bip="coca-1l" data-nome="Coca-Cola 1 L" data-preco="R$ 12,90"><img src="demo/coca-1l.webp" alt="" width="240" height="240"><span>Coca-Cola 1 L</span><svg class="cb" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 0v12M4 0v12M6 0v12M10 0v12M13 0v12M17 0v12M19 0v12M23 0v12M27 0v12M29 0v12M33 0v12M36 0v12M39 0v12" stroke="currentColor" stroke-width="1.4"/></svg></button><button type="button" class="pt" data-bip="coca-sleek" data-nome="Coca-Cola sem açúcar 220 ml" data-preco="R$ 5,50"><img src="demo/coca-sleek.webp" alt="" width="240" height="240"><span>Coca-Cola sem açúcar 220 ml</span><svg class="cb" viewBox="0 0 40 12" aria-hidden="true"><path d="M1 0v12M4 0v12M6 0v12M10 0v12M13 0v12M17 0v12M19 0v12M23 0v12M27 0v12M29 0v12M33 0v12M36 0v12M39 0v12" stroke="currentColor" stroke-width="1.4"/></svg></button></div></div></div>
       <div class="teste-lado">
         <ol class="teste-passos">
-          <li><b>Toque nos produtos</b><span>Cada toque soma no carrinho, com foto e preço. Igual ao bip do leitor.</span></li>
+          <li><b>Passe o produto no leitor</b><span>Toque num produto da prateleira, embaixo do tablet. Bipou, apareceu grande na tela e entrou no carrinho.</span></li>
           <li><b>Ou peça por voz</b><span>Veja o caixa entender “duas Coca Zero lata e uma Coca 2 litros”.</span></li>
           <li><b>Pague com Pix ou cartão</b><span>Na loja de verdade, a tela só fica verde depois que o Mercado Pago confirma.</span></li>
           <li><b>Tela verde ou vermelha</b><span>A câmera da loja vê como cada compra terminou.</span></li>
@@ -1056,38 +1075,41 @@ if(log&&qs)qs.addEventListener('click',e=>{const b=e.target.closest('button[data
  },reduz?50:1100);
 });
 
-/* ---- caixa de demonstração ---- */
+/* ---- caixa de demonstração: venda bipada ---- */
 const dm=document.getElementById('dm');if(!dm)return;
-const P={};dm.querySelectorAll('.d-p').forEach(b=>{P[b.dataset.id]={id:b.dataset.id,nome:b.querySelector('span').textContent,preco:Math.round(parseFloat(b.querySelector('b').textContent.replace('R$','').replace(',','.'))*100)}});
-let car=[],timers=[];
+const P={};document.querySelectorAll('#prat .pt').forEach(b=>{P[b.dataset.bip]={id:b.dataset.bip,nome:b.dataset.nome,preco:Math.round(parseFloat(b.dataset.preco.replace('R$','').replace(',','.'))*100)}});
+let car=[],timers=[],ac=null;
 const $=s=>dm.querySelector(s);
 function limpaT(){timers.forEach(clearTimeout);timers=[]}
 function T(f,ms){timers.push(setTimeout(f,ms))}
+function atualTela(){return dm.querySelector('.dt.on')?.dataset.t}
 function tela(t){limpaT();dm.querySelectorAll('.dt').forEach(x=>x.classList.toggle('on',x.dataset.t===t));if(t==='car')lista();if(t==='pix')qr();if(t==='voz')voz();
  if(t==='pix'||t==='cartao')T(()=>{$('#dOkTxt').textContent=brl(total())+' · obrigado!';tela('ok')},t==='pix'?3200:2800);
  if(t==='ok'||t==='ruim')T(nova,7000)}
 function total(){return car.reduce((a,i)=>a+i.p.preco*i.q,0)}
 function qtd(){return car.reduce((a,i)=>a+i.q,0)}
 function soma(id,q){const x=car.find(i=>i.p.id===id);if(x)x.q+=q;else car.push({p:P[id],q});car=car.filter(i=>i.q>0);atual()}
-function atual(){const n=qtd(),t=brl(total());$('#dQtd').textContent=n+(n===1?' item':' itens');['#dTot1','#dTot2','#dTot3'].forEach(s=>$(s).textContent=t);$('#dPagar').disabled=!n;
- dm.querySelectorAll('.d-p').forEach(b=>{const x=car.find(i=>i.p.id===b.dataset.id);b.classList.toggle('tem',!!x);b.querySelector('em').textContent=x?x.q:''})}
+function atual(){const n=qtd(),t=brl(total());$('#dQtd').textContent=n+(n===1?' item':' itens');['#dTot2','#dTot3'].forEach(s=>$(s).textContent=t);$('#dPagar').disabled=!n}
+function vit(id){const p=P[id];$('#dVitImg').src='demo/'+id+'.webp';$('#dVitNome').textContent=p.nome;$('#dVitPreco').textContent=brl(p.preco);const v=$('#dVit');v.classList.remove('bip');void v.offsetWidth;v.classList.add('bip')}
+function beep(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type='square';o.frequency.value=2600;g.gain.setValueAtTime(.06,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.12);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.13)}catch(e){}}
+function bip(id){const t=atualTela();if(!['ini','car','voz'].includes(t))return false;beep();soma(id,1);if(t!=='car')tela('car');else lista();vit(id);return true}
+function render(L){L.innerHTML=car.map(itemH).join('');L.querySelectorAll('.nm').forEach((s,k)=>{s.textContent=car[k].p.nome;const sm=document.createElement('small');sm.textContent=brl(car[k].p.preco*car[k].q);s.appendChild(sm)})}
 function itemH(i,k){return '<div class="d-it"><img src="demo/'+i.p.id+'.webp" alt=""><span class="nm"></span><span class="q"><button type="button" data-k="'+k+'" data-d="-1" aria-label="Menos">−</button><b>'+i.q+'</b><button type="button" data-k="'+k+'" data-d="1" aria-label="Mais">+</button></span></div>'}
-function lista(){const L=$('#dLista');if(!car.length){L.innerHTML='<p class="d-vazio">Carrinho vazio. Toque em Produtos.</p>';return}
- L.innerHTML=car.map(itemH).join('');L.querySelectorAll('.nm').forEach((s,k)=>{s.textContent=car[k].p.nome;const sm=document.createElement('small');sm.textContent=brl(car[k].p.preco*car[k].q);s.appendChild(sm)})}
+function lista(){const L=$('#dLista');if(!car.length){L.innerHTML='<p class="d-vazio">Passe um produto no leitor.</p>';return}render(L)}
 function qr(){let h='';const n=21;for(let y=0;y<n;y++)for(let x=0;x<n;x++){const f=(x<7&&y<7)||(x>13&&y<7)||(x<7&&y>13);let on;if(f){const a=x>13?x-14:x,b=y>13?y-14:y;on=a===0||a===6||b===0||b===6||(a>1&&a<5&&b>1&&b<5)}else on=((x*7+y*13+x*y)%5)<2;h+='<i'+(on?'':' class="b"')+'></i>'}$('#dQr').innerHTML=h}
 function voz(){const fr='duas Coca Zero lata e uma Coca 2 litros',o=$('#dOuv'),L=$('#dVozLista'),mic=$('.d-mic'),est=$('#dEst');o.textContent='';L.innerHTML='';$('#dVozIr').disabled=true;mic.classList.remove('parado');est.textContent='Ouvindo';
  let i=0;const passo=()=>{i++;o.textContent='“'+fr.slice(0,i)+(i<fr.length?'':'”');if(i<fr.length)T(passo,reduz?0:45);else T(()=>{est.textContent='Entendi';mic.classList.add('parado');
-  car=[];soma('coca-zero-lata',2);soma('coca-2l',1);L.innerHTML=car.map(itemH).join('');L.querySelectorAll('.nm').forEach((s,k)=>{s.textContent=car[k].p.nome;const sm=document.createElement('small');sm.textContent=brl(car[k].p.preco*car[k].q);s.appendChild(sm)});
-  $('#dVozIr').disabled=false;$('#dVozIr').textContent='Ir ao carrinho · '+brl(total())},500)};T(passo,700)}
+  soma('coca-zero-lata',2);soma('coca-2l',1);render(L);$('#dVozIr').disabled=false;$('#dVozIr').textContent='Ir ao carrinho · '+brl(total());vitDepois='coca-2l'},500)};T(passo,700)}
+let vitDepois=null;
 function nova(){car=[];atual();tela('ini')}
 dm.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.go){tela(b.dataset.go);return}
- if(b.dataset.id){soma(b.dataset.id,1);b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');return}
+ if(b.dataset.go){tela(b.dataset.go);if(b.dataset.go==='car'&&vitDepois){vit(vitDepois);vitDepois=null}return}
  if(b.dataset.pay){if(!car.length)return;tela(b.dataset.pay);return}
- if(b.dataset.k!=null){const it=car[+b.dataset.k];if(it){it.q+= +b.dataset.d;car=car.filter(i=>i.q>0);atual();lista();const V=$('#dVozLista');if(V.closest('.dt.on')){V.innerHTML=car.map(itemH).join('');V.querySelectorAll('.nm').forEach((s,k)=>{s.textContent=car[k].p.nome;const sm=document.createElement('small');sm.textContent=brl(car[k].p.preco*car[k].q);s.appendChild(sm)});$('#dVozIr').disabled=!car.length;$('#dVozIr').textContent=car.length?'Ir ao carrinho · '+brl(total()):'Ir ao carrinho'}}return}
+ if(b.dataset.k!=null){const it=car[+b.dataset.k];if(it){it.q+= +b.dataset.d;car=car.filter(i=>i.q>0);atual();if(atualTela()==='voz'){render($('#dVozLista'));$('#dVozIr').disabled=!car.length}else lista()}return}
  if(b.dataset.act==='cancelar'){car=[];atual();tela('ruim')}
  if(b.dataset.act==='voz')tela('voz');
  if(b.dataset.act==='nova')nova()});
+document.getElementById('prat').addEventListener('click',e=>{const b=e.target.closest('.pt');if(!b)return;if(bip(b.dataset.bip)){b.classList.remove('ok');void b.offsetWidth;b.classList.add('ok')}else{b.classList.remove('nao');void b.offsetWidth;b.classList.add('nao')}});
 document.querySelectorAll('.teste-lado [data-act="nova"]').forEach(b=>b.addEventListener('click',nova));
 atual();
 })();
