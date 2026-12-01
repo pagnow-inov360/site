@@ -602,6 +602,18 @@ footer .logo .nome{font-size:21px}
 @media(prefers-reduced-motion:reduce){.d-toque,.d-mic span,.d-card,.d-spin,.nuc-tick .mono i{animation:none}}
 .topo nav a{white-space:nowrap}
 .ia-breve .st::before{content:none}.ia-breve .st{background:#fff6cc;border-color:#e8d27a;color:#7a5d00}
+
+.car{position:relative;aspect-ratio:800/1280;border-radius:22px;overflow:hidden;background:#0b0b0b}
+.abre .tablet.tab .car .sl{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .55s ease}
+.abre .tablet.tab .car .sl.on{opacity:1}
+.car .rosto{position:absolute;top:1.6%;right:2.4%;width:19%;aspect-ratio:153/205;border:2px solid var(--y);border-radius:9%/7%;overflow:hidden;background:#000;opacity:0;transform:scale(.92);transition:opacity .4s,transform .4s;z-index:2}
+.car .rosto.on{opacity:1;transform:none}
+.abre .tablet.tab .car .rosto img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0}
+.car .rosto span{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.62);color:#fff;font:700 1.55cqw/1.2 Inter,sans-serif;text-align:center;padding:1cqw .6cqw;letter-spacing:.02em}
+.car-leg{align-items:center}
+.car-leg .pts{display:flex;gap:6px}
+.car-leg .pts button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#3a3d46;cursor:pointer;transition:width .3s,background .3s}
+.car-leg .pts button[aria-current]{width:22px;background:var(--y)}
 </style>
 </head>
 <body>
@@ -633,8 +645,8 @@ footer .logo .nome{font-size:21px}
       </div>
     </div>
     <figure class="disp">
-      <div class="tablet tab"><div class="scr"><img src="telas/caixa-hero.webp" alt="Tela real do caixa no tablet: categorias de produtos com fotos, carrinho e logo da loja" width="800" height="1280" fetchpriority="high"></div></div>
-      <figcaption class="leg mono"><span>Tela real do caixa</span><span>Tablet 10"</span></figcaption>
+      <div class="tablet tab"><div class="scr car" id="carro" aria-roledescription="carrossel" aria-label="Fluxo de compra no caixa"><img class="sl on" src="telas/caixa-inicio.webp" alt="Tela inicial do caixa: toque para começar ou passe o código de barras" width="800" height="1280" fetchpriority="high" data-l="Início"><img class="sl" src="telas/caixa-hero.webp" alt="Categorias de produtos com fotos" width="800" height="1280" loading="lazy" data-l="Categorias" data-r aria-hidden="true"><img class="sl" src="telas/caixa-produtos.webp" alt="Busca de produtos com foto e preço" width="800" height="1280" loading="lazy" data-l="Produtos" data-r aria-hidden="true"><img class="sl" src="telas/caixa-carrinho.webp" alt="Carrinho com foto, preço de cada item e total" width="800" height="1280" loading="lazy" data-l="Carrinho" data-r aria-hidden="true"><img class="sl" src="telas/caixa-pagamento.webp" alt="Escolha da forma de pagamento: Pix, débito, crédito ou aproximação" width="800" height="1280" loading="lazy" data-l="Pagamento" data-r aria-hidden="true"><img class="sl" src="telas/caixa-finalizada.webp" alt="Tela verde de compra finalizada" width="800" height="1280" loading="lazy" data-l="Finalizada" data-r aria-hidden="true"><div class="rosto" aria-hidden="true"><img src="telas/rosto-demo.webp" alt="" width="216" height="252"><span>VOCÊ ESTÁ SENDO FILMADO</span></div></div></div>
+      <figcaption class="leg mono car-leg"><span id="carL">1/6 · Início</span><span class="pts" id="carP"><button type="button" aria-label="Tela 1: Início" aria-current="true"></button><button type="button" aria-label="Tela 2: Categorias"></button><button type="button" aria-label="Tela 3: Produtos"></button><button type="button" aria-label="Tela 4: Carrinho"></button><button type="button" aria-label="Tela 5: Pagamento"></button><button type="button" aria-label="Tela 6: Finalizada"></button></span></figcaption>
     </figure>
   </div>
 </section>
@@ -1080,6 +1092,15 @@ document.querySelectorAll('.teste-lado [data-act="nova"]').forEach(b=>b.addEvent
 atual();
 })();
 
+</script>
+<script>
+/* carrossel do topo: fluxo de compra completo, do início à tela verde */
+(function(){const c=document.getElementById('carro');if(!c)return;const sl=[...c.querySelectorAll('.sl')],ro=c.querySelector('.rosto'),L=document.getElementById('carL'),pts=[...document.querySelectorAll('#carP button')];let i=0,tm=null;
+function ir(n){i=(n+sl.length)%sl.length;sl.forEach((s,k)=>{s.classList.toggle('on',k===i);if(k===i)s.removeAttribute('aria-hidden');else s.setAttribute('aria-hidden','true')});ro.classList.toggle('on',sl[i].hasAttribute('data-r'));pts.forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));L.textContent=(i+1)+'/'+sl.length+' · '+sl[i].dataset.l}
+function auto(){clearTimeout(tm);tm=setTimeout(()=>{ir(i+1);auto()},i===sl.length-1?3600:2600)}
+pts.forEach((b,k)=>b.addEventListener('click',()=>{ir(k);auto()}));
+c.addEventListener('click',()=>{ir(i+1);auto()});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)auto();})();
 </script>
 </body>
 </html>
