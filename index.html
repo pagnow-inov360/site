@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>PagNow · Sistema de autoatendimento para mercadinhos autônomos</title>
-<meta name="description" content="Caixa de autoatendimento no tablet, cartão e Pix Mercado Pago, NFC-e automática, entrada de NF-e pela SEFAZ e painel de gestão para várias lojas. A partir de R$ 149 por loja.">
+<meta name="description" content="Caixa de autoatendimento no tablet, cartão e Pix Mercado Pago, NFC-e automática, entrada de NF-e pela SEFAZ e painel de gestão para várias lojas. R$ 149 por loja/mês, sem taxa de implantação.">
 <meta name="theme-color" content="#090a0d">
 <link rel="icon" href="marca/simbolo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="marca/icone-192.png">
@@ -31,7 +31,7 @@ window.PAGNOW_TAGS={
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://pagnow.com.br/#org","name":"PagNow","url":"https://pagnow.com.br/","logo":"https://pagnow.com.br/marca/icone-192.png","contactPoint":{"@type":"ContactPoint","telephone":"+55-85-99901-7203","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}},
-{"@type":"SoftwareApplication","name":"PagNow","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","description":"Sistema de autoatendimento para mercadinhos autônomos: caixa no tablet, cartão e Pix, NFC-e automática, estoque e painel de gestão para várias lojas.","publisher":{"@id":"https://pagnow.com.br/#org"},"offers":{"@type":"Offer","price":"149","priceCurrency":"BRL","description":"A partir de R$ 149 por loja"}}
+{"@type":"SoftwareApplication","name":"PagNow","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","description":"Sistema de autoatendimento para mercadinhos autônomos: caixa no tablet, cartão e Pix, NFC-e automática, estoque e painel de gestão para várias lojas.","publisher":{"@id":"https://pagnow.com.br/#org"},"offers":{"@type":"Offer","price":"149","priceCurrency":"BRL","description":"R$ 149 por loja/mês, sem taxa de implantação (Campanha 2027, 20 primeiras assinaturas)"}}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -209,7 +209,7 @@ section{padding:120px 0}
 .tabela td .n{color:#b8b4a6}
 .tabela tfoot td{border:0;padding-top:22px}
 .tabela tfoot .btn{width:100%;min-height:46px;font-size:15px}
-.extra{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);margin-top:48px}
+.extra{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--g);margin-top:48px}
 .extra p{border-top:1px solid var(--ink);padding-top:14px;color:var(--ink2);font-size:15.5px}
 .extra b{display:block;color:var(--ink);font:700 17px var(--disp);margin-bottom:4px}
 .rolar{overflow-x:auto;-webkit-overflow-scrolling:touch}
@@ -353,6 +353,20 @@ h1,h2,h3{font-weight:700;letter-spacing:-.04em}
 .tabela tfoot td.dest{border-radius:0 0 14px 14px;padding-bottom:22px}
 .pc{border:1px solid var(--line);border-radius:16px;background:var(--card)}
 .pc.dest{border-color:var(--ink);background:#fff7c2}
+
+/* oferta única */
+.oferta{display:grid;grid-template-columns:minmax(260px,340px) 1fr;border:1.5px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--paper);box-shadow:0 30px 60px -40px rgba(11,12,15,.5)}
+.of-preco{background:#fff7c2;padding:32px;display:flex;flex-direction:column;align-items:flex-start;border-right:1.5px solid var(--ink)}
+.of-preco .selo{font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:#fff;padding:6px 12px;border-radius:999px;margin-bottom:22px}
+.of-preco .preco{font:800 64px/1 var(--disp);letter-spacing:-.04em;color:var(--ink)}
+.of-preco .preco small{font-size:22px;letter-spacing:0;vertical-align:top;margin-right:4px}
+.of-preco .un{font-family:var(--mono);font-size:12px;color:var(--ink3);margin-top:10px;text-transform:uppercase}
+.of-preco .vagas{margin:20px 0 24px;font-size:15px;color:var(--ink2);line-height:1.45}
+.of-preco .btn{margin-top:auto;width:100%}
+.of-itens{list-style:none;margin:0;padding:32px;display:grid;grid-template-columns:1fr 1fr;column-gap:32px;align-content:center}
+.of-itens li{padding:12px 0 12px 22px;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink2);position:relative}
+.of-itens li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+@media(max-width:720px){.oferta{grid-template-columns:1fr}.of-preco{border-right:0;border-bottom:1.5px solid var(--ink);padding:24px}.of-itens{grid-template-columns:1fr;padding:8px 24px 16px}}
 
 /* dúvidas e contato */
 .duv dt{font-weight:600}
@@ -658,7 +672,7 @@ footer .logo .nome{font-size:21px}
         <a class="btn sec" href="#teste">Testar o caixa agora</a>
       </div>
       <div class="fatos">
-        <div><b>R$ 149</b><span>a partir de, por loja/mês</span></div>
+        <div><b>R$ 149</b><span>por loja/mês, sem implantação</span></div>
         <div><b>0%</b><span>do faturamento: sem royalties</span></div>
         <div><b>NFC-e</b><span>emitida a cada venda</span></div>
       </div>
@@ -944,40 +958,33 @@ footer .logo .nome{font-size:21px}
     <div class="cab">
       <p class="mono">10 · Planos</p>
       <div>
-        <h2>A partir de R$ 149 por loja.</h2>
+        <h2>R$ 149 por loja. Tudo incluído.</h2>
         <p class="lede">Mensalidade fixa, sem parte do faturamento. Contrato de 12 meses. Servidor, atualizações da SEFAZ e suporte incluídos.</p>
       </div>
     </div>
-    <div class="rolar">
-    <table class="tabela">
-      <thead><tr>
-        <th scope="col"><span class="mono" style="color:var(--ink3)">Por loja, por mês</span></th>
-        <th scope="col"><span class="nome">Essencial</span><span class="para">Primeira loja</span><span class="preco"><small>R$</small>149</span><span class="un">+ R$ 990 implantação</span></th>
-        <th scope="col" class="dest"><span class="nome">Profissional</span><span class="para">Controle de perdas</span><span class="preco"><small>R$</small>249</span><span class="un">+ R$ 990 implantação</span></th>
-        <th scope="col"><span class="nome">Rede</span><span class="para">A partir de 10 lojas</span><span class="preco"><small>R$</small>199</span><span class="un">+ R$ 990 implantação</span></th>
-      </tr></thead>
-      <tbody>
-        <tr><td>Caixa no tablet com voz</td><td><span class="s" aria-label="Incluído"></span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Cartão e Pix Mercado Pago</td><td><span class="s" aria-label="Incluído"></span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>NFC-e automática</td><td><span class="s" aria-label="Incluído"></span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Painel de produtos, preços e vendas</td><td><span class="s" aria-label="Incluído"></span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Telas verde e vermelha, 18+</td><td><span class="s" aria-label="Incluído"></span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Entrada de NF-e pela SEFAZ</td><td><span class="n">—</span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Abastecimento e perdas por loja</td><td><span class="n">—</span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Câmera do caixa e vídeos</td><td><span class="n">—</span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>App do cliente e anúncios</td><td><span class="n">—</span></td><td class="dest"><span class="s" aria-label="Incluído"></span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-        <tr><td>Relatório consolidado da rede</td><td><span class="n">—</span></td><td class="dest"><span class="n">—</span></td><td><span class="s" aria-label="Incluído"></span></td></tr>
-      </tbody>
-      <tfoot><tr><td></td>
-        <td><a class="btn sec" href="#contato" data-plano="Essencial">Escolher</a></td>
-        <td class="dest"><a class="btn pri" href="#contato" data-plano="Profissional">Escolher</a></td>
-        <td><a class="btn sec" href="#contato" data-plano="Rede">Falar da rede</a></td></tr></tfoot>
-    </table>
-    </div>
-    <div class="planos-cel"><article class="pc"><span class="nome">Essencial</span><span class="para">Primeira loja</span><span class="preco"><small>R$</small>149</span><span class="un">por loja/mês + R$ 990 implantação</span><ul><li>Caixa no tablet com voz</li><li>Cartão e Pix Mercado Pago</li><li>NFC-e automática</li><li>Painel de produtos, preços e vendas</li><li>Telas verde e vermelha, 18+</li></ul><a class="btn sec" href="#contato" data-plano="Essencial">Escolher</a></article><article class="pc dest"><span class="nome">Profissional</span><span class="para">Controle de perdas</span><span class="preco"><small>R$</small>249</span><span class="un">por loja/mês + R$ 990 implantação</span><ul><li>Caixa no tablet com voz</li><li>Cartão e Pix Mercado Pago</li><li>NFC-e automática</li><li>Painel de produtos, preços e vendas</li><li>Telas verde e vermelha, 18+</li><li>Entrada de NF-e pela SEFAZ</li><li>Abastecimento e perdas por loja</li><li>Câmera do caixa e vídeos</li><li>App do cliente e anúncios</li></ul><a class="btn pri" href="#contato" data-plano="Profissional">Escolher</a></article><article class="pc"><span class="nome">Rede</span><span class="para">A partir de 10 lojas</span><span class="preco"><small>R$</small>199</span><span class="un">por loja/mês + R$ 990 implantação</span><ul><li>Caixa no tablet com voz</li><li>Cartão e Pix Mercado Pago</li><li>NFC-e automática</li><li>Painel de produtos, preços e vendas</li><li>Telas verde e vermelha, 18+</li><li>Entrada de NF-e pela SEFAZ</li><li>Abastecimento e perdas por loja</li><li>Câmera do caixa e vídeos</li><li>App do cliente e anúncios</li><li>Relatório consolidado da rede</li></ul><a class="btn sec" href="#contato" data-plano="Rede">Falar da rede</a></article></div>
+    <article class="oferta">
+      <div class="of-preco">
+        <span class="selo mono">Campanha 2027</span>
+        <span class="preco"><small>R$</small>149</span>
+        <span class="un">por loja, por mês</span>
+        <p class="vagas">Para as <b>20 primeiras assinaturas</b>. Sem taxa de implantação.</p>
+        <a class="btn pri" href="#contato" data-plano="Campanha 2027">Garantir minha vaga</a>
+      </div>
+      <ul class="of-itens">
+        <li>Caixa no tablet com voz</li>
+        <li>Cartão e Pix Mercado Pago</li>
+        <li>NFC-e automática</li>
+        <li>Painel de produtos, preços e vendas</li>
+        <li>Telas verde e vermelha, 18+</li>
+        <li>Entrada de NF-e pela SEFAZ</li>
+        <li>Abastecimento e perdas por loja</li>
+        <li>Câmera do caixa e vídeos</li>
+        <li>App do cliente e anúncios</li>
+        <li>Relatório consolidado da rede</li>
+      </ul>
+    </article>
     <div class="extra">
       <p><b>Sua marca no sistema</b>Para redes e franqueadoras: caixa, app e painel com o seu nome e as suas cores. Sob consulta.</p>
-      <p><b>Licença por loja</b>Prefere comprar? R$ 4.900 por loja, com manutenção de R$ 99 por mês.</p>
       <p><b>Sem franquia</b>Franquias do setor cobram de R$ 35 mil a R$ 200 mil de entrada e de 3% a 10% do faturamento. Aqui, não.</p>
     </div>
   </div>
