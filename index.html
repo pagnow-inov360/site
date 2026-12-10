@@ -30,8 +30,9 @@ window.PAGNOW_TAGS={
 <script src="medicao.js" defer></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://pagnow.com.br/#org","name":"PagNow","url":"https://pagnow.com.br/","logo":"https://pagnow.com.br/marca/icone-192.png","contactPoint":{"@type":"ContactPoint","telephone":"+55-85-99901-7203","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}},
-{"@type":"SoftwareApplication","name":"PagNow","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","description":"Sistema de autoatendimento para mercadinhos autônomos: caixa no tablet, cartão e Pix, NFC-e automática, estoque e painel de gestão para várias lojas.","publisher":{"@id":"https://pagnow.com.br/#org"},"offers":{"@type":"Offer","price":"149","priceCurrency":"BRL","description":"R$ 149 por loja/mês, sem taxa de implantação (Campanha 2027, 20 primeiras assinaturas)"}}
+{"@type":"WebSite","@id":"https://pagnow.com.br/#site","name":"PagNow","url":"https://pagnow.com.br/","inLanguage":"pt-BR","publisher":{"@id":"https://pagnow.com.br/#org"}},
+{"@type":"Organization","@id":"https://pagnow.com.br/#org","name":"PagNow","url":"https://pagnow.com.br/","description":"Sistema de autoatendimento para mercadinhos autônomos, criado pela Beep Smart Mercadinhos (Ceará).","areaServed":"BR","parentOrganization":{"@type":"Organization","name":"Beep Smart Mercadinhos"},"logo":"https://pagnow.com.br/marca/icone-192.png","contactPoint":{"@type":"ContactPoint","telephone":"+55-85-99901-7203","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}},
+{"@type":"SoftwareApplication","name":"PagNow","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","url":"https://pagnow.com.br/","inLanguage":"pt-BR","featureList":"Caixa de autoatendimento no tablet; Pix e cartão; NFC-e automática; estoque do centro de distribuição e das lojas; app do abastecedor; vídeo das vendas canceladas; painel para várias lojas; marca própria da loja","description":"Sistema de autoatendimento para mercadinhos autônomos: caixa no tablet, cartão e Pix, NFC-e automática, estoque e painel de gestão para várias lojas.","publisher":{"@id":"https://pagnow.com.br/#org"},"offers":{"@type":"Offer","price":"149","priceCurrency":"BRL","url":"https://pagnow.com.br/#planos","availability":"https://schema.org/InStock","description":"R$ 149 por loja/mês, sem taxa de implantação (Campanha 2027, 20 primeiras assinaturas)"}}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -368,6 +369,7 @@ h1,h2,h3{font-weight:700;letter-spacing:-.04em}
 .of-itens li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
 @media(max-width:720px){.oferta{grid-template-columns:1fr}.of-preco{border-right:0;border-bottom:1.5px solid var(--ink);padding:24px}.of-itens{grid-template-columns:1fr;padding:8px 24px 16px}}
 
+.duv-mais{margin-top:28px;font:600 16px Inter}.duv-mais a{color:inherit;text-underline-offset:4px}
 /* dúvidas e contato */
 .duv dt{font-weight:600}
 form{border:1px solid var(--ink);border-radius:18px;box-shadow:0 30px 60px -36px rgba(11,12,15,.55)}
@@ -1001,6 +1003,7 @@ footer .logo .nome{font-size:21px}
       <div><dt>A tela do caixa mostra a minha marca?</dt><dd>Sim. O comprador vê o nome e a logo da sua loja. PagNow é o sistema por trás.</dd></div>
       <div><dt>Já uso outro sistema. Perco meus produtos?</dt><dd>Não. Os produtos são importados das suas notas de compra, com código de barras, NCM e custo.</dd></div>
     </dl>
+    <p class="duv-mais"><a href="perguntas-frequentes/">Ver todas as perguntas frequentes</a></p>
   </div>
 </section>
 
@@ -1031,7 +1034,7 @@ footer .logo .nome{font-size:21px}
   <div class="wrap">
     <span class="logo" role="img" aria-label="PagNow"><svg class="sim" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#FFD60A"/><g transform="translate(32 32) scale(.9) translate(-33.5 -35)" fill="none" stroke="#0b0b0b" stroke-linecap="round"><path d="M15 23v32" stroke-width="8"/><circle cx="25" cy="31" r="8.5" stroke-width="7.5"/><path d="M40.5 19.2a17 17 0 0 1 0 23.6" stroke-width="4.6"/><path d="M46.6 13.3a25.5 25.5 0 0 1 0 35.4" stroke-width="4.6"/></g></svg><span class="nome">Pag<b>Now</b></span></span>
     <span>Um sistema da Beep Smart Mercadinhos · Ceará · 2026</span>
-    <nav><a href="blog/">Blog</a><a href="https://wa.me/5585999017203" target="_blank" rel="noopener">WhatsApp</a></nav>
+    <nav><a href="blog/">Blog</a><a href="perguntas-frequentes/">Perguntas frequentes</a><a href="https://wa.me/5585999017203" target="_blank" rel="noopener">WhatsApp</a></nav>
   </div>
 </footer>
 
