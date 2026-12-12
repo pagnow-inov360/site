@@ -67,3 +67,9 @@ footer .logo .nome{color:var(--ink)}footer .logo .nome b{color:var(--ink)}
 footer .logo .sim{width:32px;height:32px}
 footer nav{margin-left:auto;display:flex;gap:20px}
 footer nav a{text-decoration:none;font-weight:600;color:var(--ink2)}
+
+/* teste grátis 15 dias */
+.btn.y{background:var(--y)!important;color:#111!important;border-color:var(--y)!important}
+.btn.y:hover{background:#ffe14d!important}
+.cta-art .bts{display:flex;gap:12px;flex-wrap:wrap}
+.cta-teste{margin:32px 0}

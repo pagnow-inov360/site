@@ -36,6 +36,7 @@
     var a=e.target.closest&&e.target.closest('a');if(!a)return;
     if(/wa\.me|whatsapp/.test(a.href))evento('clique_whatsapp',{local:(a.closest('section,header,footer')||{}).id||a.className||'pagina'},T.adsWhats,'Contact');
     else if(a.dataset.plano)evento('escolheu_plano',{plano:a.dataset.plano});
+    else if(a.dataset.teste||/app\.pagnow\.com\.br\/teste/.test(a.href))evento('teste_gratis_clique',{local:a.dataset.teste||'link'},T.adsTeste,'StartTrial');
   },true);
   document.addEventListener('submit',function(e){
     if(e.target.id!=='form')return;var f=new FormData(e.target);if(!(f.get('nome')||'').trim())return;
