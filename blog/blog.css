@@ -53,6 +53,7 @@ a{color:inherit}
 .cta-art .mono{color:var(--y)}
 .cta-art b{display:block;font:800 26px/1.2 var(--disp);letter-spacing:-.03em;margin:10px 0 10px}
 .cta-art span{display:block;color:#b8bcc6;margin-bottom:22px}
+.cta-art b s{color:#8c919c;font-weight:600;text-decoration-thickness:2px;margin-right:6px}
 .cta-art .bts{display:flex;gap:12px;flex-wrap:wrap}
 .cta-art .btn.pri{background:var(--y);color:var(--ink);border-color:var(--y)}
 .cta-art .btn.sec{color:#fff;border-color:#fff}.cta-art .btn.sec:hover{background:#fff;color:var(--ink)}
