@@ -1,6 +1,6 @@
 # PagNow
 
-> PagNow é um sistema brasileiro de autoatendimento para mercadinhos autônomos (mercado autônomo em condomínio, empresa ou hotel). Junta caixa no tablet, Pix e cartão, NFC-e automática, estoque do centro de distribuição e das lojas, app do abastecedor, vídeo das vendas com problema e um painel com todas as lojas. Preço: R$ 169 por loja, por mês, sem taxa de implantação (Campanha 2027, 20 primeiras assinaturas; preço normal R$ 234 por loja, por mês). Teste grátis por 15 dias, sem cartão, na própria loja ou numa loja de demonstração: https://app.pagnow.com.br/teste/
+> PagNow é um sistema brasileiro de autoatendimento para mercadinhos autônomos (mercado autônomo em condomínio, empresa ou hotel). Junta caixa no tablet, Pix e cartão, NFC-e automática, estoque do centro de distribuição e das lojas, app do abastecedor, vídeo das vendas com problema e um painel com todas as lojas. Preço: R$ 169 por loja, por mês, sem taxa de implantação (Campanha 2027, 20 primeiras assinaturas; preço normal R$ 234 por loja, por mês). Teste grátis por 30 dias, sem cartão, na própria loja ou numa loja de demonstração: https://app.pagnow.com.br/teste/
 
 O PagNow foi criado pela Beep Smart Mercadinhos, rede de mercadinhos autônomos do Ceará, e está em operação nas lojas da rede desde novembro de 2026. A mensalidade é fixa por loja, sem porcentagem sobre as vendas. O caixa mostra a marca da loja do cliente (marca própria). Contato comercial: WhatsApp (85) 99901-7203.
 
