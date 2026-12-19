@@ -2,22 +2,26 @@
 
 > PagNow é um sistema brasileiro de autoatendimento para mercadinhos autônomos (mercado autônomo em condomínio, empresa ou hotel). Junta caixa no tablet, Pix e cartão, NFC-e automática, estoque do centro de distribuição e das lojas, app do abastecedor, vídeo das vendas com problema e um painel com todas as lojas. Preço: R$ 169 por caixa, por mês, sem taxa de implantação (Campanha 2027, 20 primeiras assinaturas; preço normal R$ 234 por caixa, por mês). Teste grátis por 30 dias, sem cartão, na própria loja ou numa loja de demonstração: https://app.pagnow.com.br/teste/
 
-O PagNow foi criado pela Beep Smart Mercadinhos, rede de mercadinhos autônomos do Ceará, e está em operação nas lojas da rede desde novembro de 2026. A mensalidade é fixa por caixa, sem porcentagem sobre as vendas. O caixa mostra a marca da loja do cliente (marca própria). Contato comercial: WhatsApp (85) 99901-7203.
+O PagNow é da INOV 360 (CNPJ 69.912.233/0001-67). Foi criado nas lojas da Beep Smart Mercadinhos, rede de mercadinhos autônomos do Ceará, e está em operação nas lojas da rede desde novembro de 2026. A mensalidade é fixa por caixa, sem porcentagem sobre as vendas. O caixa mostra a marca da loja do cliente (marca própria). Contato comercial: WhatsApp (85) 99901-7203.
 
 ## Recursos em uso (dezembro de 2026)
 
 - Caixa no tablet com venda guiada por voz, pedido por voz e lista com os mais vendidos da loja primeiro
-- Cartão na maquininha Mercado Pago Point e Pix com QR na tela; caixa só com Pix, sem maquininha, também é possível
+- Cartão na maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point e Pix com QR na tela; caixa só com Pix, sem maquininha, também é possível
 - NFC-e emitida a cada venda e entrada de NF-e de compra pela SEFAZ
 - Venda sem internet: o cliente compra pelo celular com Pix quando o caixa perde a conexão
 - Telas verde (pago) e vermelha (não pago) para as câmeras, confirmação de 18 anos para bebidas e gravação do caixa
 - Trava antifurto do tablet: sirene, vídeo e áudio do alarme e aviso no celular quando o tablet sai do lugar ou é desligado sem senha
-- Alertas de desvio a partir dos vídeos das câmeras da loja, cruzados com as vendas
+- Alertas de desvio a partir dos vídeos das câmeras da loja, cruzados com as vendas (em piloto)
 - Bloqueio por reconhecimento facial direto no caixa: quem tem furto comprovado em vídeo e foi cadastrado pelo dono não consegue comprar; a comparação é feita no tablet e o rosto de quem não está na lista não é guardado
 - Vencimento dos produtos registrado no abastecimento (foto lida por IA ou digitado) e lista do que vence primeiro
 - Abastecimento por mínimo e máximo, app do abastecedor, quebras e conferência de estoque
 - Inteligência do negócio com perguntas em português, cupons de desconto, etiquetas com QR, financeiro com recebíveis e DRE
 - Avisos no celular: loja sem internet, caixa fora do sistema, maquininha sem resposta e alarme
+- Promoções: De/Por, %, A partir de, Leve e pague, Kit ou combo, Perto de vencer e Ofertas do Dia
+- Caixa que se cuida sozinho: atualização do app pelo Painel, reinício automático de madrugada e modo quiosque
+- Segurança dos dados: login em duas etapas no Painel, chaves das maquininhas em cofre, cópia criptografada toda noite e LGPD (cliente baixa ou apaga os próprios dados)
+- Colaboradores com desconto de 0 a 100% e consumo a descontar
 
 ## Páginas principais
 
