@@ -499,6 +499,29 @@ footer .logo .nome{font-size:21px}
 .abre .tablet.fone::after{left:11px;right:11px}
 @media(max-width:980px){.abre .disp{margin-top:8px}.abre .disp:has(.fone){justify-self:center;width:300px}.abre .disp:has(.tab){justify-self:center;width:min(380px,100%)}}
 
+/* jeitos de comprar */
+.jeitos{margin-top:72px;padding-top:56px;border-top:1.5px solid var(--ink)}
+.jeitos-cab{display:grid;grid-template-columns:240px 1fr;gap:48px;margin-bottom:36px}
+.jeitos-cab .mono{padding-top:8px;color:var(--ink3)}
+.jeitos-cab h3{font:800 clamp(26px,3vw,36px)/1.1 var(--disp);letter-spacing:-.03em;margin:0;max-width:780px}
+.jeitos-cab p{margin:14px 0 0;color:var(--ink2);font-size:17px;max-width:620px}
+.jeitos-g{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}
+.jeito{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 28px 0}
+.jeito>b{display:flex;align-items:center;gap:12px;font:800 21px var(--disp);letter-spacing:-.02em}
+.jeito>b .ico{width:40px;height:40px;border-radius:10px;background:var(--ink);color:var(--y);display:grid;place-items:center;flex:none}
+.jeito>b .ico svg{width:20px;height:20px}
+.jeito ul{list-style:none;padding:0;margin:18px 0 0}
+.jeito li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px;color:var(--ink2)}
+.jeito li strong{color:var(--ink);font-weight:600}
+.jeito .paga{margin:auto -28px 0;padding:16px 28px 20px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2)}
+.jeito .paga strong{color:var(--ink)}
+.sem-tablet{margin-top:var(--g);display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--k);color:#fff;border-radius:18px;padding:28px 32px}
+.sem-tablet .ico{width:56px;height:56px;border-radius:14px;background:rgba(255,214,10,.12);color:var(--y);display:grid;place-items:center}
+.sem-tablet .ico svg{width:28px;height:28px}
+.sem-tablet b{display:block;font:800 22px var(--disp);letter-spacing:-.02em;margin-bottom:6px}
+.sem-tablet p{margin:0;color:var(--kt);font-size:15.5px;max-width:62ch}
+@media(max-width:900px){.jeitos-cab{grid-template-columns:1fr;gap:12px}.jeitos-g{grid-template-columns:1fr}.sem-tablet{grid-template-columns:1fr;gap:18px}.sem-tablet .btn{justify-self:start}}
+@media(max-width:520px){.jeito{padding:22px 20px 0}.jeito .paga{margin:auto -20px 0;padding:14px 20px 18px}.jeito li{grid-template-columns:1fr;gap:4px}.sem-tablet{padding:24px 22px}}
 /* só no PagNow */
 .exc{background:var(--k);color:#fff;position:relative;overflow:hidden}
 .exc::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--kline) 1px,transparent 1px),linear-gradient(90deg,var(--kline) 1px,transparent 1px);background-size:48px 48px;opacity:.35;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
@@ -735,7 +758,7 @@ footer .logo .nome{font-size:21px}
 <header class="topo">
   <div class="wrap">
     <a class="logo" href="#" aria-label="PagNow, início"><svg class="sim" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#FFD60A"/><g transform="translate(32 32) scale(.9) translate(-33.5 -35)" fill="none" stroke="#0b0b0b" stroke-linecap="round"><path d="M15 23v32" stroke-width="8"/><circle cx="25" cy="31" r="8.5" stroke-width="7.5"/><path d="M40.5 19.2a17 17 0 0 1 0 23.6" stroke-width="4.6"/><path d="M46.6 13.3a25.5 25.5 0 0 1 0 35.4" stroke-width="4.6"/></g></svg><span class="nome">Pag<b>Now</b></span></a>
-    <nav aria-label="Seções"><a href="#exclusivos">Diferenciais</a><a href="#ia">Agente de IA</a><a href="#teste">Teste agora</a><a href="#painel">Painel</a><a href="#seguranca">Segurança</a><a href="#modulos">Módulos</a><a href="#planos">Planos</a><a href="blog/">Blog</a></nav>
+    <nav aria-label="Seções"><a href="#exclusivos">Destaques</a><a href="#ia">Agente de IA</a><a href="#teste">Teste agora</a><a href="#painel">Painel</a><a href="#seguranca">Segurança</a><a href="#modulos">Módulos</a><a href="#planos">Planos</a><a href="blog/">Blog</a></nav>
     <a class="btn pri" href="https://app.pagnow.com.br/teste/?origem=site-topo" data-teste="topo">Teste grátis<span class="txt-l">&nbsp;30 dias</span></a>
   </div>
 </header>
@@ -790,7 +813,7 @@ footer .logo .nome{font-size:21px}
 <section class="exc" id="exclusivos">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">01 · Diferenciais</p>
+      <p class="mono">01 · Destaques</p>
       <div>
         <h2>Doze recursos que nasceram de problemas reais das nossas lojas.</h2>
         <p class="lede">Todos rodam todos os dias na rede Beep Smart Mercadinhos. Os marcados “Só no PagNow” nós não encontramos em nenhum outro sistema de autoatendimento.</p>
@@ -937,6 +960,39 @@ footer .logo .nome{font-size:21px}
         <div class="tablet p"><img src="telas/caixa-finalizada.webp" alt="Tela verde de compra finalizada" width="800" height="1280" loading="lazy"></div>
         <figcaption><span class="mono"><span>Passo 4</span><span>0:40</span></span><b>Tela verde</b><p>Compra paga, estoque baixado e NFC-e enviada à SEFAZ. A câmera da loja vê a tela.</p></figcaption>
       </figure>
+    </div>
+    <div class="jeitos" id="jeitos">
+      <div class="jeitos-cab">
+        <p class="mono">Jeitos de comprar</p>
+        <div>
+          <h3>O cliente compra do jeito que preferir.</h3>
+          <p>No tablet da loja ou no próprio celular, tocando na tela, falando ou bipando o código de barras.</p>
+        </div>
+      </div>
+      <div class="jeitos-g">
+        <div class="jeito">
+          <b><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M11 17h2"/></svg></span>No tablet da loja</b>
+          <ul>
+            <li><strong>Toque na tela</strong><span>Escolhe pela categoria ou pela foto, com os mais vendidos da loja primeiro.</span></li>
+            <li><strong>Por voz, com IA</strong><span>Fala “duas Cocas e um chocolate” e o caixa monta o carrinho e responde.</span></li>
+            <li><strong>Leitor de código</strong><span>Passa o produto no leitor de código de barras ou mostra o código para a câmera do tablet.</span></li>
+          </ul>
+          <p class="paga"><strong>Paga</strong> com Pix na tela ou cartão na maquininha.</p>
+        </div>
+        <div class="jeito">
+          <b><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>No celular do cliente</b>
+          <ul>
+            <li><strong>Toque na tela</strong><span>Abre o app pelo QR da loja e escolhe os produtos pela foto.</span></li>
+            <li><strong>Leitor de código</strong><span>A câmera do celular lê o código de barras do produto.</span></li>
+          </ul>
+          <p class="paga"><strong>Paga</strong> com Pix no app ou com cartão na maquininha da loja.</p>
+        </div>
+      </div>
+      <div class="sem-tablet">
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span>
+        <div><b>Quer começar sem tablet?</b><p>O tablet na loja é um diferencial, mas não é obrigatório. Com só um QR code e uma maquininha, o cliente compra no celular e paga com Pix ou na maquininha da loja.</p></div>
+        <a class="btn y" href="#contato">Quero assim</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1131,7 +1187,7 @@ footer .logo .nome{font-size:21px}
     <div class="cab"><p class="mono">11 · Dúvidas</p><div><h2>Perguntas de dono de loja.</h2></div></div>
     <dl class="duv">
       <div><dt>Preciso de funcionário na loja?</dt><dd>Para vender, não. Você precisa de alguém para repor as prateleiras, e o sistema diz o que levar.</dd></div>
-      <div><dt>Quais equipamentos eu preciso?</dt><dd>Um tablet de 10 polegadas fixo, um leitor de código de barras e uma maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point. Se preferir, o caixa funciona só com Pix, sem maquininha.</dd></div>
+      <div><dt>Quais equipamentos eu preciso?</dt><dd>Um tablet de 10 polegadas fixo, um leitor de código de barras e uma maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point. Se preferir, o caixa funciona só com Pix, sem maquininha. Também dá para começar sem tablet: com um QR code e uma maquininha, o cliente compra no celular e paga com Pix ou na maquininha.</dd></div>
       <div><dt>E se a internet cair?</dt><dd>Com a opção ligada na loja, o caixa mostra um QR e o cliente compra pelo celular, com Pix. Quando a conexão volta, tudo se acerta sozinho, e você recebe o aviso no celular nas duas pontas.</dd></div>
       <div><dt>A nota fiscal sai sozinha?</dt><dd>Sim, com o certificado digital da sua empresa. Começamos pelo Ceará. Para outros estados, consulte.</dd></div>
       <div><dt>A tela do caixa mostra a minha marca?</dt><dd>Sim. O comprador vê o nome e a logo da sua loja. PagNow é o sistema por trás.</dd></div>
