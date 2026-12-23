@@ -233,6 +233,7 @@ section{padding:120px 0}
 .app-txt ul{list-style:none;padding:0;margin:22px 0 0;border-top:1px solid var(--line);max-width:46ch}
 .app-txt li{padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink2);font-size:15.5px}
 .app-txt strong{color:var(--ink);font-weight:600}
+.app-txt .novo{display:inline-block;margin-right:8px;padding:2px 8px;border-radius:99px;background:rgba(15,169,88,.12);color:#0a7a40;font:600 11px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;vertical-align:2px}
 .app-tels{display:flex;justify-content:center;gap:24px}
 .tel{width:min(46%,250px);background:#111;border-radius:34px;padding:9px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
 .tel img{display:block;width:100%;height:auto;border-radius:26px}
@@ -897,6 +898,7 @@ footer .logo .nome{font-size:21px}
         <ul>
           <li><strong>Só consulta.</strong> Vê o que tem e quanto custa.</li>
           <li><strong>Compra no celular.</strong> Paga com Pix no app, sem passar no caixa.</li>
+          <li><span class="novo">Novo</span><strong>Compra no celular, paga na maquininha.</strong> Monta a compra no app e passa o cartão de crédito ou débito na maquininha da loja, sem esperar o caixa. O QR leva à loja certa.</li>
           <li><strong>A pagar.</strong> Paga só as compras que a loja registrar para ele.</li>
         </ul>
       </div>
@@ -1036,7 +1038,7 @@ footer .logo .nome{font-size:21px}
         <tr><td>NFC-e</td><td>Nota fiscal do consumidor emitida a cada venda, com fila e nova tentativa se a SEFAZ cair.</td><td><span class="st">Em uso · CE</span></td></tr>
         <tr><td>Entrada de NF-e</td><td>Notas de compra do CNPJ baixadas da SEFAZ, conferência de itens e alerta de aumento de custo.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Câmera e 18+</td><td>Gravação pela câmera frontal (todas as compras ou só problemas) e confirmação de idade para bebidas.</td><td><span class="st">Em uso</span></td></tr>
-        <tr><td>App do cliente e anúncios</td><td>App instalado pelo QR da loja, ofertas e anúncios na tela do caixa com relatório para o anunciante.</td><td><span class="st">Em uso</span></td></tr>
+        <tr><td>App do cliente e anúncios</td><td>App instalado pelo QR da loja: o cliente compra no celular e paga com Pix no app ou com cartão na maquininha da loja. Ofertas e anúncios na tela do caixa com relatório para o anunciante.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Abastecimento</td><td>Mínimo e máximo por produto em cada loja, lista do que levar e perdas apontadas na reposição.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Kit Pronto</td><td>Tablet de fábrica que se liga à sua loja por QR code, com assistente que monta o cadastro.</td><td><span class="st">Em uso</span></td></tr>
         <tr><td>Inteligência</td><td>Compras, abastecimento, mínimo e máximo, produtos parados e margem por loja, com perguntas respondidas em português.</td><td><span class="st">Em uso</span></td></tr>

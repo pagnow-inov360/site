@@ -9,6 +9,7 @@ O PagNow é da INOV 360 (CNPJ 69.912.233/0001-67). Foi criado nas lojas da Beep 
 - Caixa no tablet com venda guiada por voz, pedido por voz e lista com os mais vendidos da loja primeiro
 - Cartão na maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point e Pix com QR na tela; caixa só com Pix, sem maquininha, também é possível
 - NFC-e emitida a cada venda e entrada de NF-e de compra pela SEFAZ
+- App do cliente pelo QR da loja: compra no celular e paga com Pix no app ou com cartão na maquininha da loja, sem esperar o caixa
 - Venda sem internet: o cliente compra pelo celular com Pix quando o caixa perde a conexão
 - Telas verde (pago) e vermelha (não pago) para as câmeras, confirmação de 18 anos para bebidas e gravação do caixa
 - Trava antifurto do tablet: sirene, vídeo e áudio do alarme e aviso no celular quando o tablet sai do lugar ou é desligado sem senha
