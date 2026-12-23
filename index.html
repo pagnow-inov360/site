@@ -501,27 +501,37 @@ footer .logo .nome{font-size:21px}
 
 /* jeitos de comprar */
 .jeitos{margin-top:72px;padding-top:56px;border-top:1.5px solid var(--ink)}
-.jeitos-cab{display:grid;grid-template-columns:240px 1fr;gap:48px;margin-bottom:36px}
-.jeitos-cab .mono{padding-top:8px;color:var(--ink3)}
+.jeitos-cab{display:grid;grid-template-columns:240px 1fr;gap:48px;margin-bottom:40px}
+.jeitos-cab .mono{padding-top:12px;margin:0;color:var(--ink3);display:flex;align-items:center;gap:10px;align-self:start}
+.jeitos-cab .mono::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--y);box-shadow:0 0 0 1px var(--ink);flex:none}
 .jeitos-cab h3{font:800 clamp(26px,3vw,36px)/1.1 var(--disp);letter-spacing:-.03em;margin:0;max-width:780px}
-.jeitos-cab p{margin:14px 0 0;color:var(--ink2);font-size:17px;max-width:620px}
-.jeitos-g{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}
-.jeito{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 28px 0}
-.jeito>b{display:flex;align-items:center;gap:12px;font:800 21px var(--disp);letter-spacing:-.02em}
-.jeito>b .ico{width:40px;height:40px;border-radius:10px;background:var(--ink);color:var(--y);display:grid;place-items:center;flex:none}
-.jeito>b .ico svg{width:20px;height:20px}
-.jeito ul{list-style:none;padding:0;margin:18px 0 0}
-.jeito li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px;color:var(--ink2)}
-.jeito li strong{color:var(--ink);font-weight:600}
-.jeito .paga{margin:auto -28px 0;padding:16px 28px 20px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2)}
-.jeito .paga strong{color:var(--ink)}
-.sem-tablet{margin-top:var(--g);display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--k);color:#fff;border-radius:18px;padding:28px 32px}
-.sem-tablet .ico{width:56px;height:56px;border-radius:14px;background:rgba(255,214,10,.12);color:var(--y);display:grid;place-items:center}
-.sem-tablet .ico svg{width:28px;height:28px}
-.sem-tablet b{display:block;font:800 22px var(--disp);letter-spacing:-.02em;margin-bottom:6px}
-.sem-tablet p{margin:0;color:var(--kt);font-size:15.5px;max-width:62ch}
-@media(max-width:900px){.jeitos-cab{grid-template-columns:1fr;gap:12px}.jeitos-g{grid-template-columns:1fr}.sem-tablet{grid-template-columns:1fr;gap:18px}.sem-tablet .btn{justify-self:start}}
-@media(max-width:520px){.jeito{padding:22px 20px 0}.jeito .paga{margin:auto -20px 0;padding:14px 20px 18px}.jeito li{grid-template-columns:1fr;gap:4px}.sem-tablet{padding:24px 22px}}
+.jeitos-cab div p{margin:14px 0 0;color:var(--ink2);font-size:17px;max-width:620px}
+.jf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:var(--g);row-gap:0}
+.jf-g{display:flex;align-items:center;gap:14px;padding:0 0 18px;border-bottom:1.5px solid var(--ink);margin-bottom:28px}
+.jf-g.t{grid-column:1/4}.jf-g.c{grid-column:4/6}
+.jf-g b{display:block;font:800 21px var(--disp);letter-spacing:-.02em}
+.jf-g .pg{display:block;margin-top:3px;font-size:14px;color:var(--ink3)}
+.jf-g .ico{width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--y);display:grid;place-items:center;flex:none}
+.jf-g .ico svg{width:18px;height:18px}
+.jf figure{margin:0;display:flex;flex-direction:column}
+.jf .dev{flex:1;display:flex;align-items:flex-end;justify-content:center}
+.jf .dev .tablet{width:100%}
+.jf .dev .tel{width:76%}
+.jf figcaption{border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+.jf figcaption b{display:block;font:800 18px var(--disp);letter-spacing:-.02em;margin:0 0 6px}
+.jf figcaption p{margin:0;color:var(--ink2);font-size:15px;line-height:1.55;min-height:4.65em}
+.sem-tablet{margin-top:56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;background:var(--k);color:#fff;border-radius:22px;padding:40px 44px;overflow:hidden}
+.sem-tablet .mono{color:var(--y);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.sem-tablet b{display:block;font:800 clamp(26px,3vw,34px)/1.1 var(--disp);letter-spacing:-.03em;margin:12px 0 14px}
+.sem-tablet p{margin:0 0 24px;color:var(--kt);font-size:16.5px;max-width:48ch}
+.sem-tablet ol{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px;counter-reset:p}
+.sem-tablet li{display:flex;gap:12px;align-items:center;font-size:15.5px;color:#fff;counter-increment:p}
+.sem-tablet li::before{content:counter(p);width:26px;height:26px;border-radius:50%;background:var(--y);color:#111;font:700 13px/26px var(--mono);text-align:center;flex:none}
+.sem-tablet .tels{display:flex;gap:18px;align-items:flex-end}
+.sem-tablet .tel{width:200px;background:#000;box-shadow:0 0 0 1px #2a2d36,0 30px 60px -20px rgba(0,0,0,.7)}
+.sem-tablet .tel+.tel{width:170px;margin-bottom:24px}
+@media(max-width:1000px){.jeitos-cab{grid-template-columns:1fr;gap:12px}.jf{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.jf-g{grid-column:1/-1!important;margin-bottom:0}.jf-g.c{margin-top:20px;order:2}.jf figure.c{order:3}.sem-tablet{grid-template-columns:1fr}.sem-tablet .tels{justify-content:center}}
+@media(max-width:620px){.jf{grid-template-columns:1fr;row-gap:22px}.jf figure{flex-direction:row;align-items:center;gap:20px}.jf .dev{flex:0 0 38%}.jf .dev .tel{width:86%}.jf figcaption{border-top:0;margin:0;padding:0}.jf figcaption b{font-size:18px}.jf figcaption p{min-height:0}.sem-tablet{padding:28px 22px}.sem-tablet .tel{width:46%}.sem-tablet .tel+.tel{width:40%}}
 /* só no PagNow */
 .exc{background:var(--k);color:#fff;position:relative;overflow:hidden}
 .exc::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--kline) 1px,transparent 1px),linear-gradient(90deg,var(--kline) 1px,transparent 1px);background-size:48px 48px;opacity:.35;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
@@ -969,29 +979,31 @@ footer .logo .nome{font-size:21px}
           <p>No tablet da loja ou no próprio celular, tocando na tela, falando ou bipando o código de barras.</p>
         </div>
       </div>
-      <div class="jeitos-g">
-        <div class="jeito">
-          <b><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M11 17h2"/></svg></span>No tablet da loja</b>
-          <ul>
-            <li><strong>Toque na tela</strong><span>Escolhe pela categoria ou pela foto, com os mais vendidos da loja primeiro.</span></li>
-            <li><strong>Por voz, com IA</strong><span>Fala “duas Cocas e um chocolate” e o caixa monta o carrinho e responde.</span></li>
-            <li><strong>Leitor de código</strong><span>Passa o produto no leitor de código de barras ou mostra o código para a câmera do tablet.</span></li>
-          </ul>
-          <p class="paga"><strong>Paga</strong> com Pix na tela ou cartão na maquininha.</p>
-        </div>
-        <div class="jeito">
-          <b><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>No celular do cliente</b>
-          <ul>
-            <li><strong>Toque na tela</strong><span>Abre o app pelo QR da loja e escolhe os produtos pela foto.</span></li>
-            <li><strong>Leitor de código</strong><span>A câmera do celular lê o código de barras do produto.</span></li>
-          </ul>
-          <p class="paga"><strong>Paga</strong> com Pix no app ou com cartão na maquininha da loja.</p>
-        </div>
+      <div class="jf">
+        <div class="jf-g t"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M11 17h2"/></svg></span><div><b>No tablet da loja</b><span class="pg">Paga com Pix na tela ou cartão na maquininha</span></div></div>
+        <div class="jf-g c"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><b>No celular do cliente</b><span class="pg">Paga com Pix no app ou na maquininha da loja</span></div></div>
+        <figure><div class="dev"><div class="tablet p"><img src="telas/caixa-produtos.webp" alt="Caixa no tablet: produtos por categoria com foto e preço, para escolher tocando na tela" width="800" height="1280" loading="lazy"></div></div><figcaption><b>Toque na tela</b><p>Escolhe pela foto, com os mais vendidos da loja primeiro.</p></figcaption></figure>
+        <figure><div class="dev"><div class="tablet p"><img src="telas/caixa-voz.webp" alt="Pedido por voz: o cliente falou e o caixa montou a lista com fotos e total" width="800" height="1280" loading="lazy"></div></div><figcaption><b>Por voz, com IA</b><p>Fala “duas Cocas e um chocolate” e o caixa monta o carrinho.</p></figcaption></figure>
+        <figure><div class="dev"><div class="tablet p"><img src="telas/caixa-leitor.webp" alt="Tela inicial do caixa ensinando a usar o leitor de código de barras" width="800" height="1280" loading="lazy"></div></div><figcaption><b>Leitor de código</b><p>Passa no leitor ou mostra o código para a câmera do tablet.</p></figcaption></figure>
+        <figure class="c"><div class="dev"><div class="tel"><img src="telas/app-produtos.webp" alt="App do cliente: lista de produtos da loja com foto, preço e botão de adicionar" width="780" height="1688" loading="lazy"></div></div><figcaption><b>Toque na tela</b><p>Abre o app pelo QR da loja e escolhe pela foto.</p></figcaption></figure>
+        <figure class="c"><div class="dev"><div class="tel"><img src="telas/app-ler-codigo.webp" alt="App do cliente lendo o código de barras de um produto com a câmera do celular" width="780" height="1688" loading="lazy"></div></div><figcaption><b>Leitor de código</b><p>A câmera do celular lê o código de barras.</p></figcaption></figure>
       </div>
       <div class="sem-tablet">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span>
-        <div><b>Quer começar sem tablet?</b><p>O tablet na loja é um diferencial, mas não é obrigatório. Com só um QR code e uma maquininha, o cliente compra no celular e paga com Pix ou na maquininha da loja.</p></div>
-        <a class="btn y" href="#contato">Quero assim</a>
+        <div>
+          <span class="mono">Loja sem tablet</span>
+          <b>Quer começar sem tablet?</b>
+          <p>O tablet na loja é um diferencial, mas não é obrigatório. Com só um QR code e uma maquininha, a loja já vende.</p>
+          <ol>
+            <li>O cliente lê o QR da loja e abre o app</li>
+            <li>Escolhe os produtos no celular</li>
+            <li>Paga com Pix no app ou passa o cartão na maquininha</li>
+          </ol>
+          <a class="btn y" href="#contato">Quero assim</a>
+        </div>
+        <div class="tels">
+          <div class="tel"><img src="telas/app-pague-maquininha.webp" alt="App do cliente: pague na maquininha, com o valor e os passos para passar o cartão" width="780" height="1688" loading="lazy"></div>
+          <div class="tel"><img src="telas/app-paga.webp" alt="App do cliente: compra paga no cartão, pode levar os produtos" width="780" height="1688" loading="lazy"></div>
+        </div>
       </div>
     </div>
   </div>
