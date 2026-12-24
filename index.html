@@ -538,7 +538,7 @@ footer .logo .nome{font-size:21px}
 /* top 10 diferenciais */
 .top10{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
 .c10{position:relative;grid-column:span 4;height:540px;border-radius:22px;background:linear-gradient(180deg,#14161c,#0e1015);border:1px solid var(--kline);overflow:hidden;display:flex;flex-direction:column}
-.c10.s8{grid-column:span 8}
+.c10.s8{grid-column:span 8}.c10.s6{grid-column:span 6}
 .c10 .tx{position:relative;z-index:2;padding:28px 28px 0;min-height:196px;flex:none}
 .c10 .n{display:inline-block;color:var(--y);font-size:13px;letter-spacing:.08em}
 .c10 .selo{display:inline-block;margin-left:10px;padding:3px 9px;border-radius:99px;background:rgba(255,214,10,.12);color:var(--y);font-size:10.5px;letter-spacing:.08em;vertical-align:1px}
@@ -575,7 +575,7 @@ footer .logo .nome{font-size:21px}
 .preco10 ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
 .preco10 li{display:flex;gap:10px;align-items:center;color:#111;font-weight:600;font-size:15px}
 .preco10 li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:#111 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD60A' stroke-width='3.5'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/10px no-repeat}
-.trava{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:0 24px 28px}
+.trava10{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:0 24px 28px}
 .tr-tab{position:relative;width:96px;height:96px;border-radius:26px;background:#1d1f25;box-shadow:0 0 0 1px #2c303b;color:#ff5a5f;display:grid;place-items:center}
 .tr-tab svg{width:46px;height:46px;position:relative;z-index:1;animation:trTre 1.6s ease-in-out infinite}
 .tr-ondas i{position:absolute;inset:0;border-radius:26px;border:2px solid #ff5a5f;opacity:0;animation:trOnda 2.4s ease-out infinite}
@@ -590,8 +590,8 @@ footer .logo .nome{font-size:21px}
 @keyframes trAv{0%,8%{opacity:0;transform:translateY(14px)}16%,86%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
 .ver-mod{margin-top:24px}
 .ficha.fech tbody tr:nth-child(n+9){display:none}
-@media(max-width:1000px){.c10,.c10.s8{grid-column:span 6}.c10.s8 .d10.w{right:-30px}}
-@media(max-width:680px){.top10{gap:14px}.c10,.c10.s8{grid-column:1/-1;height:520px}.c10 .tx{padding:24px 22px 0;min-height:0;padding-bottom:20px}.c10.s8 .preco10{display:block}.c10.s8 .preco10 .pz{border-bottom:1.5px solid #111;padding-bottom:18px}.c10.s8 .preco10 ul{margin-top:16px;padding-left:0;border-left:0}.c10.s8 .preco10 .pz b{font-size:64px}.c10.y{height:auto}.c10.y .preco10{position:static;margin:4px 22px 24px}.c10 b{font-size:23px}.d10.w{left:22px}.preco10{left:22px;right:22px;bottom:22px}}
+@media(max-width:1000px){.c10,.c10.s8,.c10.s6{grid-column:span 6}.c10.s8 .d10.w{right:-30px}}
+@media(max-width:680px){.top10{gap:14px}.c10,.c10.s8,.c10.s6{grid-column:1/-1;height:520px}.c10 .tx{padding:24px 22px 0;min-height:0;padding-bottom:20px}.c10.s8 .preco10{display:block}.c10.s8 .preco10 .pz{border-bottom:1.5px solid #111;padding-bottom:18px}.c10.s8 .preco10 ul{margin-top:16px;padding-left:0;border-left:0}.c10.s8 .preco10 .pz b{font-size:64px}.c10.y{height:auto}.c10.y .preco10{position:static;margin:4px 22px 24px}.c10 b{font-size:23px}.d10.w{left:22px}.preco10{left:22px;right:22px;bottom:22px}}
 @media(prefers-reduced-motion:reduce){.tr-tab svg,.tr-ondas i,.tr-av{animation:none}.tr-av{opacity:1}.anim .sl{transition:none}}
 
 /* garantia e comparação (planos) */
@@ -617,6 +617,21 @@ footer .logo .nome{font-size:21px}
 .cmp-n{margin-top:12px;color:var(--ink3);font-size:13px}
 @media(max-width:860px){.garantia{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.garantia{grid-template-columns:1fr}.cmp table{min-width:540px;font-size:14px}.cmp th,.cmp td{padding:12px 14px}}
+
+/* transições: cada seção entra como uma folha arredondada por cima da anterior */
+section.folha{position:relative;z-index:1;margin-top:-48px;padding-top:152px;border-radius:48px 48px 0 0;background-color:var(--paper);border-top:0;border-bottom:0;box-shadow:0 -1px 0 rgba(11,12,15,.06),0 -28px 56px -28px rgba(11,12,15,.28)}
+section.folha.branca{background-color:#fff}
+section.folha.painel{background-color:var(--paper2)}
+section.folha.kit{box-shadow:0 -28px 56px -28px rgba(0,0,0,.6)}
+section.folha.contato{background-color:var(--y)}section.folha.kit{background-color:var(--k)}
+section.teste.folha{background:radial-gradient(55% 45% at 12% 0%,rgba(255,214,10,.13),transparent 70%),radial-gradient(40% 40% at 95% 100%,rgba(255,214,10,.07),transparent 70%),linear-gradient(180deg,#171a23,#0e1016 70%);box-shadow:0 -1px 0 #2a2e39,0 -30px 60px -30px #000}
+section.folha::before{content:"";position:absolute;top:18px;left:50%;width:44px;height:4px;margin-left:-22px;border-radius:4px;background:currentColor;opacity:.12}
+.exc{padding-bottom:168px}
+@media(max-width:680px){section.folha{margin-top:-28px;padding-top:108px;border-radius:28px 28px 0 0}section.folha::before{top:12px}}
+/* aparecer ao rolar */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 /* só no PagNow */
 .exc{background:var(--k);color:#fff;position:relative;overflow:hidden}
 .exc::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--kline) 1px,transparent 1px),linear-gradient(90deg,var(--kline) 1px,transparent 1px);background-size:48px 48px;opacity:.35;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
@@ -853,7 +868,7 @@ footer .logo .nome{font-size:21px}
 <header class="topo">
   <div class="wrap">
     <a class="logo" href="#" aria-label="PagNow, início"><svg class="sim" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#FFD60A"/><g transform="translate(32 32) scale(.9) translate(-33.5 -35)" fill="none" stroke="#0b0b0b" stroke-linecap="round"><path d="M15 23v32" stroke-width="8"/><circle cx="25" cy="31" r="8.5" stroke-width="7.5"/><path d="M40.5 19.2a17 17 0 0 1 0 23.6" stroke-width="4.6"/><path d="M46.6 13.3a25.5 25.5 0 0 1 0 35.4" stroke-width="4.6"/></g></svg><span class="nome">Pag<b>Now</b></span></a>
-    <nav aria-label="Seções"><a href="#exclusivos">Diferenciais</a><a href="#teste">Teste agora</a><a href="#ia">Agente de IA</a><a href="#painel">Painel</a><a href="#seguranca">Segurança</a><a href="#modulos">Módulos</a><a href="#planos">Planos</a><a href="blog/">Blog</a></nav>
+    <nav aria-label="Seções"><a href="#exclusivos">Diferenciais</a><a href="#teste">Experimente</a><a href="#ia">Agente de IA</a><a href="#painel">Painel</a><a href="#seguranca">Segurança</a><a href="#modulos">Módulos</a><a href="#planos">Planos</a><a href="blog/">Blog</a></nav>
     <a class="btn pri" href="https://app.pagnow.com.br/teste/?origem=site-topo" data-teste="topo">Teste grátis<span class="txt-l">&nbsp;30 dias</span></a>
   </div>
 </header>
@@ -867,16 +882,13 @@ footer .logo .nome{font-size:21px}
       <p class="lede">Caixa no tablet que atende por voz, cobra no Pix e no cartão e emite a nota sozinho. Feito por quem tem loja: roda todo dia na rede Beep Smart Mercadinhos.</p>
       <div class="acoes teste-cta">
         <a class="btn y" href="https://app.pagnow.com.br/teste/?origem=site-hero" data-teste="hero">Começar teste grátis de 30 dias</a>
-        <a class="btn sec" href="#contato">Quero na minha loja</a>
+        <a class="btn sec" href="#teste">Ver o caixa funcionando</a>
       </div>
       <p class="teste-nota"><span>Sem cartão de crédito</span><span>Pronto em 2 minutos</span><span>Na sua loja ou em demonstração</span></p>
-      <div class="acoes">
-        <a class="btn sec" href="#teste">Testar o caixa aqui no site</a>
-      </div>
       <div class="fatos">
-        <div><b><s>R$ 234</s>R$ 169</b><span>por caixa/mês na Campanha 2027</span></div>
-        <div><b>0%</b><span>do faturamento: sem royalties</span></div>
         <div><b>+1.000</b><span>vendas pagas no 1º mês nas lojas Beep</span></div>
+        <div><b>7 dias</b><span>da assinatura à primeira venda</span></div>
+        <div><b>24 h</b><span>vendendo, até sem internet</span></div>
       </div>
     </div>
     <figure class="disp">
@@ -903,19 +915,19 @@ footer .logo .nome{font-size:21px}
       <li class="c10 s8 "><div class="tx"><span class="n mono">04</span><b>Nota fiscal e estoque sozinhos</b><p>A NFC-e sai a cada venda. As notas de compra chegam da SEFAZ e dão entrada no estoque.</p></div><div class="d10 w"><div class="nav"><div class="nav-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="anim"><img class="sl on" src="telas/painel-vendas.webp" alt="Painel de vendas com faturamento por loja e nota fiscal autorizada em cada venda" width="1800" height="1125" loading="lazy" data-l="Vendas com NFC-e"><img class="sl" src="telas/painel-notas.webp" alt="Entrada de NF-e: notas do CNPJ chegam da SEFAZ prontas para conferir" width="1800" height="1125" loading="lazy" data-l="Notas de compra"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
       <li class="c10 s4 "><div class="tx"><span class="n mono">05</span><b>Verde é pago. Vermelho, não.</b><p>A câmera da loja vê como cada compra terminou. Bebida pede 18+.</p></div><div class="d10 t"><div class="tablet p"><div class="anim"><img class="sl on" src="telas/caixa-finalizada.webp" alt="Tela verde de compra finalizada" width="800" height="1280" loading="lazy" data-l="Pago"><img class="sl" src="telas/caixa-18-anos.webp" alt="Confirmação de 18 anos para bebida alcoólica, com aviso de gravação" width="800" height="1280" loading="lazy" data-l="Bebida: 18+"><img class="sl" src="telas/caixa-nao-finalizada.webp" alt="Tela vermelha de compra não finalizada" width="800" height="1280" loading="lazy" data-l="Não pago"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
       <li class="c10 s4 "><div class="tx"><span class="n mono">06</span><b>Bloqueio facial no caixa</b><p>Quem está na lista de bloqueio da loja não consegue comprar.</p></div><div class="d10 t"><div class="tablet p"><div class="anim"><img class="sl on" src="telas/caixa-inicio.webp" alt="Caixa na tela inicial" width="800" height="1280" loading="lazy" data-l="Cliente chega"><img class="sl" src="telas/caixa-bloqueio-facial.webp" alt="Compra não autorizada: o caixa reconheceu um rosto da lista de bloqueio" width="800" height="1280" loading="lazy" data-l="Rosto bloqueado"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
-      <li class="c10 s4 "><div class="tx"><span class="n mono">07</span><b>Trava antifurto do tablet</b><p>Tirou do lugar? Sirene, vídeo e aviso no seu celular.</p></div><div class="trava" aria-hidden="true"><div class="tr-tab"><span class="tr-ondas"><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/><path d="M12 7v5M12 14.5h.01"/></svg></div><div class="tr-av"><span class="mono">PagNow · agora</span><b>Alarme da trava</b><span>Tablet saiu do carregador · Loja Torre B</span><em>Sirene ligada · gravando vídeo e áudio</em></div></div></li>
+      <li class="c10 s4 "><div class="tx"><span class="n mono">07</span><b>Trava antifurto do tablet</b><p>Tirou do lugar? Sirene, vídeo e aviso no seu celular.</p></div><div class="trava10" aria-hidden="true"><div class="tr-tab"><span class="tr-ondas"><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/><path d="M12 7v5M12 14.5h.01"/></svg></div><div class="tr-av"><span class="mono">PagNow · agora</span><b>Alarme da trava</b><span>Tablet saiu do carregador · Loja Torre B</span><em>Sirene ligada · gravando vídeo e áudio</em></div></div></li>
       <li class="c10 s4 "><div class="tx"><span class="n mono">08</span><b>Inteligência que decide com você</b><p>Diz o que comprar, o que levar a cada loja e onde a margem caiu.</p></div><div class="d10 w"><div class="nav"><div class="nav-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="anim"><img class="sl on" src="telas/painel-produtos.webp" alt="Painel de produtos com estoque e preço por loja" width="1800" height="1125" loading="lazy" data-l="Estoque por loja"><img class="sl" src="telas/painel-caixas.webp" alt="Painel de caixas: todos os tablets das lojas e o estado de cada um" width="1800" height="1125" loading="lazy" data-l="Caixas ao vivo"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
-      <li class="c10 s4 "><div class="tx"><span class="n mono">09</span><b>Sua marca em tudo</b><p>Caixa, app e painel com o logo e as cores da sua rede.</p></div><div class="d10 c"><div class="tel"><div class="anim"><img class="sl on" src="telas/app-produtos.webp" alt="App do cliente com o espaço do logo da loja" width="780" height="1688" loading="lazy" data-l="App com a sua marca"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
-      <li class="c10 s8 y"><div class="tx"><span class="n mono">10</span><b>Preço aberto, sem royalties</b><p>Ninguém do mercado publica preço. Nós publicamos.</p></div><div class="preco10"><div class="pz"><s>R$ 234</s><b>R$ 169</b><span>por caixa/mês</span></div><ul><li>Sem taxa de implantação</li><li>0% do faturamento</li><li>Teste grátis de 30 dias</li></ul></div></li>
+      <li class="c10 s6"><div class="tx"><span class="n mono">09</span><b>Sua marca em tudo</b><p>Caixa, app e painel com o logo e as cores da sua rede.</p></div><div class="d10 c"><div class="tel"><div class="anim"><img class="sl on" src="telas/app-produtos.webp" alt="App do cliente com o espaço do logo da loja" width="780" height="1688" loading="lazy" data-l="App com a sua marca"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
+      <li class="c10 s6"><div class="tx"><span class="n mono">10</span><b>Pix e cartão, na maquininha que você escolher</b><p>Moderninha Smart 2 ou Mercado Pago Point. A tela só fica verde depois que o pagamento é confirmado.</p></div><div class="d10 t"><div class="tablet p"><div class="anim"><img class="sl on" src="telas/caixa-pagamento.webp" alt="Escolha da forma de pagamento: Pix, débito, crédito ou aproximação" width="800" height="1280" loading="lazy" data-l="Forma de pagamento"><img class="sl" src="telas/caixa-finalizada.webp" alt="Tela verde: pagamento confirmado" width="800" height="1280" loading="lazy" data-l="Pagamento confirmado"></div></div><span class="passo mono" aria-hidden="true"></span></div></li>
     </ol>
     <div class="cta"><div><b>Veja os 10 funcionando na sua loja.</b><span class="t">30 dias grátis, sem cartão de crédito.</span></div><div class="bts"><a class="btn pri" href="https://app.pagnow.com.br/teste/?origem=site-top10" data-teste="site-top10">Começar teste grátis</a><a class="btn sec" href="https://wa.me/5585999017203" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Falar no WhatsApp</a></div></div>
   </div>
 </section>
 
-<section class="teste" id="teste">
+<section class="teste folha" id="teste">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">02 · Teste agora</p>
+      <p class="mono">02 · Experimente</p>
       <div>
         <h2>Passe os produtos no leitor e faça uma compra, aqui mesmo.</h2>
         <p class="lede">Bipe os produtos, peça por voz e pague. É uma demonstração: nada é cobrado e nada é gravado.</p>
@@ -947,7 +959,7 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section class="ia" id="ia">
+<section class="ia folha" id="ia">
   <div class="wrap">
     <div class="cab">
       <p class="mono">03 · Agente de IA</p>
@@ -980,7 +992,7 @@ footer .logo .nome{font-size:21px}
 </section>
 
 
-<section class="dif" id="diferenciais">
+<section class="dif folha branca" id="diferenciais">
   <div class="wrap">
     <div class="cab">
       <p class="mono">04 · Recursos</p>
@@ -1019,7 +1031,7 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section id="compra">
+<section class="folha" id="compra">
   <div class="wrap">
     <div class="cab">
       <p class="mono">05 · A compra</p>
@@ -1084,7 +1096,7 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section class="painel" id="painel">
+<section class="painel folha" id="painel">
   <div class="wrap">
     <div class="cab">
       <p class="mono">06 · O painel</p>
@@ -1112,12 +1124,12 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section class="seg" id="seguranca">
+<section class="seg folha branca" id="seguranca">
   <div class="wrap">
     <div class="cab">
       <p class="mono">07 · Segurança</p>
       <div>
-        <h2>Verde é pago. Vermelho, não.</h2>
+        <h2>Cada compra registrada. E o tablet se protege.</h2>
         <p class="lede">A cor da tela diz para a câmera da loja como a compra terminou. Bebida alcoólica só entra no carrinho depois que o cliente confirma a idade. E o próprio tablet se protege.</p>
       </div>
     </div>
@@ -1166,7 +1178,7 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section class="painel" id="modulos">
+<section class="painel folha" id="modulos">
   <div class="wrap">
     <div class="cab">
       <p class="mono">08 · Módulos</p>
@@ -1209,7 +1221,7 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section class="kit" id="kit">
+<section class="kit folha" id="kit">
   <div class="wrap">
     <div class="cab">
       <p class="mono">09 · Implantação</p>
@@ -1228,10 +1240,26 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section id="planos">
+
+<section class="painel folha" id="duvidas">
+  <div class="wrap">
+    <div class="cab"><p class="mono">10 · Dúvidas</p><div><h2>Perguntas de dono de loja.</h2></div></div>
+    <dl class="duv">
+      <div><dt>Preciso de funcionário na loja?</dt><dd>Para vender, não. Você precisa de alguém para repor as prateleiras, e o sistema diz o que levar.</dd></div>
+      <div><dt>Quais equipamentos eu preciso?</dt><dd>Um tablet de 10 polegadas fixo, um leitor de código de barras e uma maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point. Se preferir, o caixa funciona só com Pix, sem maquininha. Também dá para começar sem tablet: com um QR code e uma maquininha, o cliente compra no celular e paga com Pix ou na maquininha.</dd></div>
+      <div><dt>E se a internet cair?</dt><dd>Com a opção ligada na loja, o caixa mostra um QR e o cliente compra pelo celular, com Pix. Quando a conexão volta, tudo se acerta sozinho, e você recebe o aviso no celular nas duas pontas.</dd></div>
+      <div><dt>A nota fiscal sai sozinha?</dt><dd>Sim, com o certificado digital da sua empresa. Começamos pelo Ceará. Para outros estados, consulte.</dd></div>
+      <div><dt>A tela do caixa mostra a minha marca?</dt><dd>Sim. O comprador vê o nome e a logo da sua loja. PagNow é o sistema por trás.</dd></div>
+      <div><dt>Já uso outro sistema. Perco meus produtos?</dt><dd>Não. Os produtos são importados das suas notas de compra, com código de barras, NCM e custo.</dd></div>
+    </dl>
+    <p class="duv-mais"><a href="perguntas-frequentes/">Ver todas as perguntas frequentes</a></p>
+  </div>
+</section>
+
+<section class="folha branca" id="planos">
   <div class="wrap">
     <div class="cab">
-      <p class="mono">10 · Planos</p>
+      <p class="mono">11 · Planos</p>
       <div>
         <h2>R$ 169 por caixa. Tudo incluído.</h2>
         <p class="lede">Mensalidade fixa, sem parte do faturamento. Contrato de 12 meses. Servidor, atualizações da SEFAZ e suporte incluídos.</p>
@@ -1292,22 +1320,7 @@ footer .logo .nome{font-size:21px}
   </div>
 </section>
 
-<section class="painel" id="duvidas">
-  <div class="wrap">
-    <div class="cab"><p class="mono">11 · Dúvidas</p><div><h2>Perguntas de dono de loja.</h2></div></div>
-    <dl class="duv">
-      <div><dt>Preciso de funcionário na loja?</dt><dd>Para vender, não. Você precisa de alguém para repor as prateleiras, e o sistema diz o que levar.</dd></div>
-      <div><dt>Quais equipamentos eu preciso?</dt><dd>Um tablet de 10 polegadas fixo, um leitor de código de barras e uma maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point. Se preferir, o caixa funciona só com Pix, sem maquininha. Também dá para começar sem tablet: com um QR code e uma maquininha, o cliente compra no celular e paga com Pix ou na maquininha.</dd></div>
-      <div><dt>E se a internet cair?</dt><dd>Com a opção ligada na loja, o caixa mostra um QR e o cliente compra pelo celular, com Pix. Quando a conexão volta, tudo se acerta sozinho, e você recebe o aviso no celular nas duas pontas.</dd></div>
-      <div><dt>A nota fiscal sai sozinha?</dt><dd>Sim, com o certificado digital da sua empresa. Começamos pelo Ceará. Para outros estados, consulte.</dd></div>
-      <div><dt>A tela do caixa mostra a minha marca?</dt><dd>Sim. O comprador vê o nome e a logo da sua loja. PagNow é o sistema por trás.</dd></div>
-      <div><dt>Já uso outro sistema. Perco meus produtos?</dt><dd>Não. Os produtos são importados das suas notas de compra, com código de barras, NCM e custo.</dd></div>
-    </dl>
-    <p class="duv-mais"><a href="perguntas-frequentes/">Ver todas as perguntas frequentes</a></p>
-  </div>
-</section>
-
-<section class="contato" id="contato">
+<section class="contato folha" id="contato">
   <div class="wrap">
     <div>
       <p class="mono">12 · Contato</p>
@@ -1444,6 +1457,15 @@ function auto(){clearTimeout(tm);if(!vis||red||sl.length<2)return;tm=setTimeout(
 ir(0);if('IntersectionObserver'in window)new IntersectionObserver(e=>{vis=e[0].isIntersecting;vis?auto():clearTimeout(tm)},{threshold:.35}).observe(d);
 d.closest('.c10').addEventListener('click',e=>{if(e.target.closest('a'))return;ir(i+1);auto()})})})();
 (function(){const b=document.getElementById('verMod'),t=document.getElementById('fichaMod');if(!b||!t)return;b.addEventListener('click',()=>{const f=t.classList.toggle('fech');b.textContent=f?'Ver todos os módulos':'Mostrar menos';b.setAttribute('aria-expanded',String(!f))})})();
+</script>
+<script>
+/* aparecer ao rolar: só com JS e sem "reduzir movimento"; sem JS tudo fica visível */
+(function(){if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const sel='.cab,.c10,.cta,.difs li,.app,.passos figure,.jf figure,.jf-g,.sem-tablet,.trio figure,.seg .trava li,.facial,.ficha,.kit li,.oferta,.garantia li,.cmp,.ia-g,.nuc,.teste-g';
+const els=[...document.querySelectorAll(sel)].filter(e=>e.getBoundingClientRect().top>innerHeight);
+els.forEach((e,i)=>{e.classList.add('rv');const sib=[...e.parentElement.children].indexOf(e);e.style.transitionDelay=Math.min(sib%4,3)*90+'ms'});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vis');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+els.forEach(e=>io.observe(e));})();
 </script>
 </body>
 </html>
