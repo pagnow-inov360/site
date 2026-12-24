@@ -4,6 +4,21 @@
 
 O PagNow é da INOV 360 (CNPJ 69.912.233/0001-67). Foi criado nas lojas da Beep Smart Mercadinhos, rede de mercadinhos autônomos do Ceará, e está em operação nas lojas da rede desde novembro de 2026. A mensalidade é fixa por caixa, sem porcentagem sobre as vendas. O caixa mostra a marca da loja do cliente (marca própria). Contato comercial: WhatsApp (85) 99901-7203.
 
+## Por que escolher o PagNow (10 diferenciais)
+
+1. Vende até sem internet: o caixa mostra um QR e o cliente compra pelo celular com Pix; tudo volta sozinho quando a conexão volta. Não encontramos isso em outro sistema de autoatendimento.
+2. Pedido por voz com IA: o cliente fala o que quer e o caixa monta o carrinho. Não encontramos isso em outro sistema de autoatendimento.
+3. Loja sem tablet: só um QR code e uma maquininha; o cliente compra no app e paga no Pix ou passa o cartão na maquininha da loja.
+4. Nota fiscal (NFC-e) a cada venda e notas de compra (NF-e) que chegam da SEFAZ e dão entrada no estoque.
+5. Tela verde (pago) e vermelha (não pago) vistas pelas câmeras, com confirmação de 18 anos para bebidas.
+6. Bloqueio por reconhecimento facial no caixa para quem tem furto comprovado.
+7. Trava antifurto do tablet: sirene, vídeo e aviso no celular.
+8. Inteligência que diz o que comprar, o que levar a cada loja e onde a margem caiu.
+9. Marca própria: caixa, app e painel com o logo e as cores da rede do cliente.
+10. Preço aberto e sem royalties: R$ 169 por caixa/mês (Campanha 2027), R$ 0 de entrada e 0% do faturamento. Franquias do setor cobram de R$ 35 mil a R$ 200 mil de entrada e de 3% a 10% do faturamento.
+
+Prova: em operação nas lojas da Beep Smart Mercadinhos desde novembro de 2026, com mais de 1.000 vendas pagas no primeiro mês.
+
 ## Recursos em uso (dezembro de 2026)
 
 - Caixa no tablet com venda guiada por voz, pedido por voz e lista com os mais vendidos da loja primeiro
@@ -29,6 +44,8 @@ O PagNow é da INOV 360 (CNPJ 69.912.233/0001-67). Foi criado nas lojas da Beep 
 ## Páginas principais
 
 - [Site do PagNow](https://pagnow.com.br/): recursos, telas do caixa e do painel, preço e contato
+- [Sistema para mercadinho autônomo](https://pagnow.com.br/sistema-para-mercadinho-autonomo/): página do produto para quem procura um sistema
+- [Teste grátis de 30 dias](https://app.pagnow.com.br/teste/): cadastro em 2 minutos, sem cartão
 - [Perguntas frequentes](https://pagnow.com.br/perguntas-frequentes/): preço, equipamentos, pagamento, NFC-e, internet, estoque, perdas, franquia e como contratar
 
 ## Blog
