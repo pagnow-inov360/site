@@ -66,7 +66,7 @@ footer{padding:40px 0;border-top:1px solid var(--line)}
 footer .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap;color:var(--ink3);font-size:14px}
 footer .logo .nome{color:var(--ink)}footer .logo .nome b{color:var(--ink)}
 footer .logo .sim{width:32px;height:32px}
-footer nav{margin-left:auto;display:flex;gap:20px}
+footer nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:12px 20px}
 footer nav a{text-decoration:none;font-weight:600;color:var(--ink2)}
 
 /* teste grátis 30 dias */
