@@ -17,7 +17,7 @@ a{color:inherit}
 .topo nav{display:flex;gap:28px;margin-left:auto;font:600 15px Inter}
 .topo nav a{text-decoration:none;color:#c9ccd4}.topo nav a:hover{color:#fff}
 .topo .btn{min-height:42px;background:var(--y);color:var(--ink);border-color:var(--y)}
-@media(max-width:720px){.topo nav{display:none}.topo .btn{margin-left:auto}}
+@media(max-width:720px){.topo nav{display:none}.topo .btn{margin-left:auto}.topo .wrap{gap:16px}.topo .btn{padding-left:14px;padding-right:14px;font-size:14px;white-space:nowrap}}
 /* índice */
 .indice{padding:72px 0 96px}
 .cab{max-width:760px;margin-bottom:48px}
