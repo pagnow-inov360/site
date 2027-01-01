@@ -23,7 +23,9 @@ Prova: em operação nas lojas da Beep Smart Mercadinhos desde novembro de 2026,
 
 - Caixa no tablet com venda guiada por voz, pedido por voz e lista com os mais vendidos da loja primeiro
 - Cartão na maquininha Moderninha Smart 2 (PagBank) ou Mercado Pago Point e Pix com QR na tela; caixa só com Pix, sem maquininha, também é possível
-- NFC-e emitida a cada venda e entrada de NF-e de compra pela SEFAZ
+- NFC-e emitida a cada venda (em uso no Ceará; nos outros estados, após teste aprovado na SEFAZ) e entrada de NF-e de compra pela SEFAZ
+- Contrato sem fidelidade e sem multa: no cancelamento, paga só a mensalidade do mês seguinte
+- A integração da Moderninha custa R$ 30 por caixa/mês à parte; com Mercado Pago Point não há esse custo
 - App do cliente pelo QR da loja: compra no celular e paga com Pix no app ou com cartão na maquininha da loja, sem esperar o caixa
 - Jeitos de comprar: no tablet da loja (toque na tela, voz com IA, leitor de código de barras ou câmera do tablet) ou no celular do cliente (toque na tela ou câmera lendo o código de barras)
 - Loja sem tablet: só um QR code e uma maquininha; o cliente compra no celular e paga com Pix ou na maquininha da loja
